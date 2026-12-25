@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/PIcDYE746qQ/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/PIcDYE746qQ" title="Writing conditions in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.13 · 0:51 · 2026-12-25 · [Watch on YouTube](https://youtu.be/PIcDYE746qQ)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.13 · 0:52 · 2026-12-25 · [Watch on YouTube](https://youtu.be/PIcDYE746qQ)
 
 Write conditions that work: compare a field with a value, combine with AND and OR, use LIKE with %, IN with a list, IS NULL for empty fields and NOT to negate. An incomplete condition is flagged in red and will not apply.
 

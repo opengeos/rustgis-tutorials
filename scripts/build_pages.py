@@ -61,10 +61,10 @@ def split_description(description):
     Returns:
         A tuple of the introduction, the list of steps and the list of data credits.
     """
-    intro, steps, *rest = description.split("\n\n")
-    heading, *steps = steps.split("\n")
-    if heading != "In this video:":
-        raise ValueError(f"no 'In this video:' list after: {intro}")
+    intro, *rest = description.split("\n\n")
+    steps = []
+    if rest and rest[0].startswith("In this video:\n"):
+        steps = rest.pop(0).split("\n")[1:]
     credits = [
         p for p in rest if not p.startswith(("Use RustGIS in your browser:", "Series “"))
     ]
@@ -140,7 +140,7 @@ Start with module 1.
 ## About the videos
 
 The videos are published on the [TerraPipe channel]({CHANNEL}), which also has tutorials for
-[GeoLibre](https://geolibre.app) and [terrio](https://github.com/opengeos/terrio). For written
+[GeoLibre](https://tutorials.geolibre.app) and [terrio](https://tutorials.terrio.dev). For written
 documentation, see the [RustGIS user guide](https://rustgis.app/user-guide/).
 """
     )
@@ -188,14 +188,12 @@ def video_page(module, video):
 [Module {module["number"]}: {module["title"]}](index.md) · Lesson {video["module"]}.{video["lesson"]} · {clock(video["duration"])} · {published} · [Watch on YouTube](https://youtu.be/{video["id"]})
 
 {markdown(intro)}
-
-## In this video
-
 """
-    page += "".join(f"- {markdown(step)}\n" for step in steps)
+    if steps:
+        page += "\n## In this video\n\n" + "".join(f"- {markdown(step)}\n" for step in steps)
     if credits:
         page += "\n## Data and credits\n\n" + "\n\n".join(
-            markdown(p).replace("\n", "  \n") for p in credits
+            markdown(p).replace("\n", "<br>\n") for p in credits
         )
         page += "\n"
     return page

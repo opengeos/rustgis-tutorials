@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/uXr6w-5BtTk/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/uXr6w-5BtTk" title="Summarising a column in RustGIS: Statistics and Infographics" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.5 · 0:53 · 2026-12-25 · [Watch on YouTube](https://youtu.be/uXr6w-5BtTk)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.5 · 0:54 · 2026-12-25 · [Watch on YouTube](https://youtu.be/uXr6w-5BtTk)
 
 Summarize a column without building a new table: Statistics gives count, sum, mean, minimum, maximum and deviation, and works on just the selected rows. You will also read the Infographics of what is in view and open a chart of the layer.
 

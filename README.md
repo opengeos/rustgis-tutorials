@@ -12,7 +12,10 @@ uv pip install -r requirements_docs.txt
 uv run --no-project zensical serve
 ```
 
-## Add new videos
+## New videos
+
+The `docs` workflow looks for new videos every day and whenever `main` changes, and adds them to the
+published site without committing them. To bring the repository up to date as well, run:
 
 ```bash
 python scripts/sync_videos.py   # fetch new videos into data/videos.json
@@ -20,11 +23,11 @@ python scripts/build_pages.py   # rewrite the pages and the navigation
 ```
 
 The sync picks up channel videos whose title mentions RustGIS and ends in a lesson number, such as
-`(6.17)`. It needs [yt-dlp](https://github.com/yt-dlp/yt-dlp) or uv. Add `--all` to refresh the
-videos already listed too.
+`(6.17)`. It needs [yt-dlp](https://github.com/yt-dlp/yt-dlp) or uv. It fetches only videos that
+are missing; add `--all` to refresh the others too.
 
-The pages in `docs/` and the tutorials in the `zensical.toml` navigation are generated, so edit
-`data/modules.json`, `data/videos.json` or `scripts/build_pages.py` instead. A new module needs an
-entry in `data/modules.json`.
+A new module is added to `data/modules.json` with a plain title and summary, which you can then
+edit. The pages in `docs/` and the tutorials in the `zensical.toml` navigation are generated, so
+edit the files in `data/` or `scripts/build_pages.py` instead.
 
 Merging to `main` publishes the site to GitHub Pages.

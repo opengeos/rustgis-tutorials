@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/b6R73jrifsk/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/b6R73jrifsk" title="Pop-ups in RustGIS: which layers answer a click" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.6 · 0:45 · 2026-12-25 · [Watch on YouTube](https://youtu.be/b6R73jrifsk)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.6 · 0:46 · 2026-12-25 · [Watch on YouTube](https://youtu.be/b6R73jrifsk)
 
 Choose which layers answer a click on the map with Identify: only the topmost layer, all visible layers, or the layer picked in the Layers pane. You will step through the features under the click, zoom to one, and turn pop-ups off.
 

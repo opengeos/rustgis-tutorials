@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/Le4q7an7UgI/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/Le4q7an7UgI" title="Get RustGIS and set it up your way" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 1: First steps and projects](index.md) · Lesson 1.1 · 0:56 · 2026-12-23 · [Watch on YouTube](https://youtu.be/Le4q7an7UgI)
+[Module 1: First steps and projects](index.md) · Lesson 1.1 · 0:57 · 2026-12-23 · [Watch on YouTube](https://youtu.be/Le4q7an7UgI)
 
 Learn how to get RustGIS, a free and open-source GIS, and set it up your way. Use it in your browser with nothing to install, add it as a web app, or download it for desktop and mobile. Then set the language, the theme, the interface size and what happens when it starts.
 

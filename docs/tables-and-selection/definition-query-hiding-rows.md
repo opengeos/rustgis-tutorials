@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/M0OvNQZobdk/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/M0OvNQZobdk" title="Definition Query in RustGIS: hiding rows" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.12 · 0:55 · 2026-12-25 · [Watch on YouTube](https://youtu.be/M0OvNQZobdk)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.12 · 0:56 · 2026-12-25 · [Watch on YouTube](https://youtu.be/M0OvNQZobdk)
 
 Hide the rows you do not need with a Definition Query: write a condition, see how many rows match, and the map and statistics use only those. Hidden rows are not selected by later queries until you clear the query.
 
