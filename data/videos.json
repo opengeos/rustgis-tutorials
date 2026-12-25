@@ -1,0 +1,852 @@
+[
+  {
+    "id": "Le4q7an7UgI",
+    "module": 1,
+    "lesson": 1,
+    "slug": "get-rustgis-and-set-it-up-your-way",
+    "title": "Get RustGIS and set it up your way",
+    "duration": 56,
+    "published": "20261223",
+    "description": "Learn how to get RustGIS, a free and open-source GIS, and set it up your way. Use it in your browser with nothing to install, add it as a web app, or download it for desktop and mobile. Then set the language, the theme, the interface size and what happens when it starts.\n\nIn this video:\n• Use it in your browser, with nothing to install\n• You can also install it as a web app\n• Installers are at downloads.rustgis.app and on GitHub releases\n• On Windows, the easiest way is the Microsoft Store\n• Or use a package manager such as winget or Homebrew\n• On your phone, get it on Google Play and the App Store\n• On the desktop, Check for Updates tells you about new versions\n• The Settings tab gathers RustGIS's options\n• In Language you pick the interface language\n• Theme changes the colours and the scale adjusts the size\n• Start-up decides what happens when RustGIS opens\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "hqxUpAuyc2c",
+    "module": 1,
+    "lesson": 2,
+    "slug": "get-to-know-the-rustgis-window-and-find-what-you-need",
+    "title": "Get to know the RustGIS window and find what you need",
+    "duration": 59,
+    "published": "20261223",
+    "description": "A tour of the RustGIS window so you know where everything is: the ribbon, the Layers pane, the map and the status bar. Learn to arrange your panes and to find any command with Ctrl+K, plus where to find help, the version and the keyboard shortcuts.\n\nIn this video:\n• At the top, the ribbon groups commands into tabs\n• On the left, Layers lists the layers; its tabs open Browser and Data Sources\n• The map sits in the middle, one tab per map, with zoom buttons\n• At the bottom, the status bar shows the scale, the coordinates and the coordinate system\n• On View, Windows opens panes; Pane Sets saves your arrangement\n• Can't find a command? Press Ctrl+K and search by name\n• Type a few letters and pick a result: its dialog or pane opens\n• At the bottom left, the search box finds layers and places\n• On Help, Learning Resources opens the user guide\n• About shows the RustGIS version\n• Shortcuts shows the list of keyboard shortcuts\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "xNBUF3mXXik",
+    "module": 1,
+    "lesson": 3,
+    "slug": "rustgis-projects-open-save-and-coordinate-system",
+    "title": "RustGIS projects: open, save and coordinate system",
+    "duration": 56,
+    "published": "20261223",
+    "description": "Learn to work with projects in RustGIS: start a new one, save it to a .rgis file, open it again and import QGIS and GeoLibre projects. You will also see how to choose the project's coordinate system and how to keep a template with your setup, without the data.\n\nIn this video:\n• Map starts a blank project; World Atlas opens a sample one\n• Save and Save As write the project to a .rgis file; Open brings it back\n• QGIS Project and GeoLibre Project open projects from those programs\n• Project Properties holds the coordinate system; new maps and layers are created in it\n• The globe beside the box opens an explorer to find and pick the system\n• If you pick none, it comes from the first layer you add\n• What you import arrives as new maps, with their layers, order and style\n• Project Template keeps the setup, without the data\n• With Ctrl+K, search for Open Custom Template\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "bhQLSm_N3OA",
+    "module": 1,
+    "lesson": 4,
+    "slug": "dont-lose-your-work-undo-recover-and-warnings",
+    "title": "Don't lose your work in RustGIS: undo, recover and warnings",
+    "duration": 55,
+    "published": "20261223",
+    "description": "Protect your work in RustGIS. Learn to undo and redo changes, go back to a point in the history, turn on autosave and recover your project if the program closes badly. You will also see how to read error, warning and data-loss messages, and how to report a problem.\n\nIn this video:\n• Undo, with Ctrl+Z, takes back your last change\n• Redo, with Ctrl+Y, applies it again\n• Undo History lists your latest changes\n• Pick one to go back to that point\n• In Settings, Autosave copies your work every few minutes\n• If RustGIS closes badly, it offers to recover your work on launch\n• The Messages button in the status bar keeps the history\n• Filter by errors, warnings or data losses\n• Each data loss explains what happened and what to do\n• Report a Problem gathers a report with the version and system\n\nSynthetic sample data, made for this video (not real data): sample parcels.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "Wd_k8RwVP2U",
+    "module": 1,
+    "lesson": 5,
+    "slug": "organize-your-layers-and-maps",
+    "title": "Organize your layers and maps in RustGIS",
+    "duration": 55,
+    "published": "20261223",
+    "description": "Keep your project tidy: learn to show, hide, reorder, rename, copy, group and filter layers in the Layers pane. Then work with several maps in the same project: add them, duplicate them, rename them and change the order of their tabs.\n\nIn this video:\n• Tick or untick a layer to show or hide it\n• Drag it, or use Alt+Shift and the arrows, to change its order\n• Right-click to zoom to or remove the layer; F2 renames it\n• Ctrl+click picks several layers; Ctrl+C and Ctrl+V copy them\n• Group related layers to move and hide them together\n• Filter by name, or list layers by data source or by selection\n• A project can hold several maps; the + button adds one\n• Right-click a tab to duplicate the map; F2 renames it\n• The duplicated map appears as a new tab\n• Drag the tabs to change their order\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "Ceo3-cp3ufI",
+    "module": 1,
+    "lesson": 6,
+    "slug": "tune-your-rustgis-workspace-and-watch-its-performance",
+    "title": "Tune your RustGIS workspace and watch its performance",
+    "duration": 53,
+    "published": "20261223",
+    "description": "Adapt RustGIS to the way you work: customize the ribbon and the quick access bar, check and create keyboard shortcuts, and see your maps as a list or as cards. Learn also to use the session log and the Diagnostic Monitor to watch performance and switch between GPU and CPU.\n\nIn this video:\n• At the top left, the quick access bar holds New, Open, Save, Undo and Redo\n• Keyboard Shortcuts lists the keys, such as Ctrl+K, and lets you assign your own\n• In Command Search, right-click a command to open its shortcuts\n• In Browser you see the project's maps as a list\n• Browser View shows them as cards; double-click opens one\n• The session log records every command you ran\n• The Diagnostic Monitor shows performance\n• In the status bar you see the draw time and frame rate, and can switch between GPU and CPU\n\nSynthetic sample data, made for this video (not real data): sample parcels.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "kAGJEfSaHUs",
+    "module": 1,
+    "lesson": 7,
+    "slug": "extend-rustgis-with-extensions-and-plugins",
+    "title": "Extend RustGIS with extensions and plugins",
+    "duration": 56,
+    "published": "20261223",
+    "description": "Extend what RustGIS can do. Learn the difference between extensions, which are built in and switch on, and plugins, which you find and install in the Plugin Manager. As an example, install the Basemaps plugin and change the basemap, raster or vector.\n\nIn this video:\n• Extensions are parts of RustGIS that come built in, each with its own switch\n• Turn on Imagery and its tab appears, with the imagery tools\n• A plugin is not built in: the Plugin Manager finds it in the registry\n• Search for Basemaps and install it\n• Basemaps adds a tab of public basemaps\n• Pick one, such as OpenStreetMap, and the map shows it\n• Pick another, like Esri World Imagery, and it replaces the first\n• Vector basemaps, like OpenFreeMap Liberty, work the same way\n• Plugins install on desktop and on the web; on iOS they can't be installed\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
+  },
+  {
+    "id": "YVEMZQhPtOo",
+    "module": 2,
+    "lesson": 1,
+    "slug": "formats-rustgis-opens",
+    "title": "Formats RustGIS opens",
+    "duration": 62,
+    "published": "20261223",
+    "description": "See the file formats RustGIS opens: GeoJSON and Shapefile (even zipped), GeoPackage, GeoParquet and FlatGeobuf, KML and KMZ, GPX, spreadsheets, GML, tables without geometry and LiDAR point clouds. Add Data recognizes the format, and you can drop any file on the map.\n\nIn this video:\n• GeoJSON and Shapefile, even zipped, are the everyday ones\n• A GeoPackage holds several layers in one file: they all arrive together\n• GeoParquet and FlatGeobuf, made for big data, open the same way\n• KML and KMZ bring the places marked in Google Earth\n• GPX brings a GPS's routes and points: three layers from one file\n• A spreadsheet opens like a CSV: lon and lat make the points\n• GML, the exchange format of many agencies, comes in too\n• A table with no geometry comes in too, and opens as a table\n• A LiDAR point cloud, .las or .laz, draws at once\n• Drop any on the map: RustGIS recognizes the format\n\nData in this video: La Candelaria, Bogotá. Lots, streets, places and cadastral sectors, places, streets and places and streets from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nComputed or edited by us from that data: the LiDAR-style point cloud, made from that relief grid.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "DgChfMe2R5k",
+    "module": 2,
+    "lesson": 2,
+    "slug": "add-files-to-your-rustgis-map-even-large-ones",
+    "title": "Add files to your RustGIS map, even large ones",
+    "duration": 62,
+    "published": "20261223",
+    "description": "Learn to add files to your map in RustGIS: vectors, rasters and photos with GPS, one or several at a time, or by dragging them onto the window. You will also see how to load sample data and how RustGIS handles large files, reading only what you see and telling you when it draws a sample.\n\nIn this video:\n• Pick one or several at once; each file becomes a layer\n• The arrow opens more options, such as delimited text or DXF\n• Ask Which Layers to Add lets you choose when a file holds several\n• No data at hand? Sample data loads layers to practise with\n• Pick World Countries and the layer shows up on your map\n• Vectors, rasters and photos with GPS come in; you can also drag them onto the window\n• RustGIS does not load a large file whole\n• It reads only what you see and follows you as you move\n• With over two hundred fifty thousand features at once, it draws a sample and says so\n• Load All Features brings them into memory, for example to edit them\n\nData in this video: La Candelaria, Bogotá. Streets, places and cadastral sectors from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nImagery: Sentinel-2 L2A of 22 Jan 2025 and 19 Dec 2022 (Copernicus / ESA, free and open data), downloaded from the Earth Search catalog: https://earth-search.aws.element84.com/v1\n\nSynthetic sample data, made for this video (not real data): a GeoPackage of 300,000 random points.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre), IDECA and Copernicus and ESA (Sentinel-2) for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "mCMliUBM5Hk",
+    "module": 2,
+    "lesson": 3,
+    "slug": "look-after-your-source-file-and-fix-data-rustgis-reads-wrongly",
+    "title": "Look after your source file and fix data RustGIS reads wrongly",
+    "duration": 63,
+    "published": "20261223",
+    "description": "Fix the most common problems with your source files. Learn to reconnect a file that was moved, reload data, publish your changes to the file, and correct a layer that lands in the wrong place by defining its projection. You will also see how to replace a missing .prj and fix wrongly read accents in a Shapefile.\n\nIn this video:\n• File moved? Repair Data Source reconnects it\n• File changed outside RustGIS? Reload Data reads it again\n• Source File State tells you whether the file changed\n• Publish to Source writes your edits back to the file\n• If a layer lands in the wrong place, it lacks its coordinate system\n• Define Projection tells it which system its coordinates are in\n• Import Shapefile with Projection replaces a missing or wrong .prj\n• When importing a DXF, pick its coordinate system too\n• If accents come out wrong, the Shapefile uses another encoding\n• A .cpg file states it, or type a dBASE encoding in Add Data\n\nSynthetic sample data, made for this video (not real data): a sample GeoPackage with cities, a sample table of cities, sample cities of France and a sample CAD drawing.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "uQ3A06B6nmE",
+    "module": 2,
+    "lesson": 4,
+    "slug": "from-tables-to-points-csv-wkt-and-addresses",
+    "title": "From tables to points in RustGIS: CSV, WKT and addresses",
+    "duration": 57,
+    "published": "20261223",
+    "description": "Turn tables into points on the map. Learn to load a CSV or a spreadsheet with longitude and latitude columns, to use a WKT column that holds each row's geometry, and to geocode addresses to create a point layer with the result.\n\nIn this video:\n• Pick a CSV or a spreadsheet, then its columns\n• Inside, the CSV has one row per point, with its longitude and latitude\n• If there are longitude and latitude columns, RustGIS finds them\n• With WKT, a single column holds each row's geometry\n• No coordinates? Geocode Addresses turns addresses into points\n• First add your table of addresses\n• Type the fields that make up the address, separated by commas\n• Each address found is a point in a new layer\n• A field notes whether each address was found\n\nSynthetic sample data, made for this video (not real data): a sample table of cities and a sample table of addresses.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "k80wSy5rMf8",
+    "module": 2,
+    "lesson": 5,
+    "slug": "speed-up-big-data-caches-and-memory",
+    "title": "Speed up big data in RustGIS: caches and memory",
+    "duration": 58,
+    "published": "20261223",
+    "description": "Make your big data run faster in RustGIS. Learn to fill and empty the feature cache, turn on the automatic cache, manage the indexes of large Shapefiles and set a limit on the memory used when a whole layer is read.\n\nIn this video:\n• Fill prepares it right now\n• Empty frees that space when you need it back\n• Cancel stops a fill that is taking too long\n• Auto Cache keeps it filled for you, so you never have to\n• A large Shapefile builds an index the first time you open it; reopening reuses it\n• Empty Index Cache frees that disk space; indexes are rebuilt when needed\n• Whole-Read Memory limits what a layer read whole can use\n• Automatic uses up to a quarter of your computer's memory\n• Or type your own cap in MiB and press Apply\n• It applies to the next reads that bring a whole layer into memory\n\nSynthetic sample data, made for this video (not real data): a sample table of cities.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "Jtv8FTl0WYE",
+    "module": 2,
+    "lesson": 6,
+    "slug": "save-and-reuse-your-connections",
+    "title": "Save and reuse your connections in RustGIS",
+    "duration": 60,
+    "published": "20261223",
+    "description": "Save and reuse your connections in RustGIS. Data Sources gathers where your data comes from: create a named connection, test it, choose how it logs in (the key is never saved in the project), open it, add several layers at once and manage it from its right-click menu. The Library already holds public sources.\n\nIn this video:\n• New Connection opens a form by type: database, service, tiles\n• Give it a name, group and address, and reuse it any time\n• Test checks the connection without saving it\n• Does the service ask for access? User and password, or an API key\n• The key is never saved in the connection or the project\n• Saved in its group, it opens and lists the service's layers\n• Select several and Add Selected brings them all\n• They land on the map, with a time control for what changes\n• Right-click a connection: edit, test, duplicate, refresh or remove\n• The Library already holds public sources, like basemaps and catalogues\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nOnline sources shown in this video: NASA GIBS (Global Imagery Browse Services): https://gibs.earthdata.nasa.gov.\n\nThanks to UAECD (Bogotá Cadastre), IDECA and NASA GIBS for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "zfmd4HO_hDI",
+    "module": 2,
+    "lesson": 7,
+    "slug": "load-data-from-a-web-address-and-open-portals",
+    "title": "Load data from a web address and open portals in RustGIS",
+    "duration": 65,
+    "published": "20261223",
+    "description": "Bring data that lives on the internet into your map. Learn to add a file from its web address, read services that answer in pages, download only an area of an indexed FlatGeobuf or GeoParquet, and search open-data portals such as data.gov, Socrata, ArcGIS Hub and CKAN.\n\nIn this video:\n• Paste the file's address\n• The file downloads and arrives as a layer\n• For a service that answers in pages, open Advanced and tick Read every page\n• GeoJSON, CSV and more; a cloud-optimised GeoTIFF is not downloaded whole\n• Fill in Area to read only part of an indexed FlatGeobuf or GeoParquet\n• Where to look? Search Open Data checks catalogues\n• Pick a portal and type a word, such as parks\n• There are catalogues for data.gov, Socrata, ArcGIS Hub and CKAN sites\n• ArcGIS Portal and Portolan have their own entry\n• And there are entries by country, such as the United States and France\n\nOnline sources shown in this video: Populated places: Natural Earth, public domain: https://www.naturalearthdata.com; OGC API demo server of pygeoapi: https://demo.pygeoapi.io; FlatGeobuf test data: https://flatgeobuf.org.\n\nThanks to Natural Earth, pygeoapi and FlatGeobuf for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "CxbYd3-9u7A",
+    "module": 2,
+    "lesson": 8,
+    "slug": "connect-map-services-and-databases-to-rustgis",
+    "title": "Connect map services and databases to RustGIS",
+    "duration": 64,
+    "published": "20261223",
+    "description": "Connect RustGIS to map services and databases. Learn to add WMS, WMTS, WFS, WCS, OGC API and ArcGIS services by pasting their address, to use the time control, and to connect PostGIS, MySQL, MariaDB or SQL Server without keeping the password in the project.\n\nIn this video:\n• Paste the service's address; RustGIS detects its type\n• Pick the layers you want\n• Each layer you add arrives on the map\n• If a layer changes over time, a time control appears\n• WMS, WMTS, WFS, WCS, OGC API and ArcGIS all work\n• Data in a database? Database connects a desktop database\n• Type the connection for PostGIS, MySQL, MariaDB or SQL Server\n• Add the password: it is not kept in the project\n• List Tables shows those with geometry; pick one or all\n• There is also an option for enterprise geodatabases\n\nOnline sources shown in this video: NASA GIBS (Global Imagery Browse Services): https://gibs.earthdata.nasa.gov.\n\nThanks to NASA GIBS for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "9EhPAUWKmOY",
+    "module": 2,
+    "lesson": 9,
+    "slug": "map-services-in-depth",
+    "title": "Map services in depth in RustGIS",
+    "duration": 62,
+    "published": "20261223",
+    "description": "Go further with web services in RustGIS: filter a list of thousands of layers, keep a service as a connection, choose how a WMS is drawn, list the collections of an OGC API, search a CSW catalogue by words and browse an ArcGIS services directory. With a protected service you sign in on the portal's page; RustGIS never sees your password.\n\nIn this video:\n• Type a word and the filter searches every layer, not only the ones you see\n• Save as Connection keeps the service, without its password or keys\n• Add and the layer lands on the map; the dialog stays open for more\n• A WMS arrives as one picture; Draw as switches it to tiles\n• An OGC API lists its collections: some of features, others of tiles\n• Looking for a service to use? Search a CSW catalogue by words\n• Each result shows its links: WMS and WFS services, and downloads\n• An ArcGIS directory is browsed folder by folder with Open\n• With a protected service you sign in on the portal's page: RustGIS never sees your password\n\nOnline sources shown in this video: NASA GIBS (Global Imagery Browse Services): https://gibs.earthdata.nasa.gov; OGC API demo server of pygeoapi: https://demo.pygeoapi.io; Esri ArcGIS sample server: https://sampleserver6.arcgisonline.com/arcgis/rest/services; geocat.ch, the Swiss federal geodata catalog (CSW): https://www.geocat.ch.\n\nThanks to NASA GIBS, pygeoapi, Esri and geocat.ch for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "MIh-rEF80LE",
+    "module": 2,
+    "lesson": 10,
+    "slug": "sql-queries-and-your-data-sources",
+    "title": "SQL queries and your data sources in RustGIS",
+    "duration": 63,
+    "published": "20261223",
+    "description": "Query your data with SQL and organize your sources. Learn to write DuckDB queries in the SQL pane, read Parquet, CSV or DuckDB databases and send the result to the map as a new layer. You will also see the Data Sources pane: recent items, favourites, folders, named connections and private S3 buckets.\n\nIn this video:\n• Write a SELECT query; it can read a Parquet, a CSV or a DuckDB database\n• Run, or Ctrl+Enter, shows the first rows in a table\n• Add to Map sends the result to a new layer\n• Keep your sources at hand: the Data Sources pane gathers them\n• Recent remembers the last twenty you added\n• Right-click, then Add to Favourites keeps the ones you use most\n• The source now sits under Favourites, at the top\n• Add Folder connects a folder on your computer\n• New Connection keeps services, databases, buckets and tile layers under a name\n• For a private S3 bucket, S3… keeps the connection and lets you browse it\n\nSynthetic sample data, made for this video (not real data): a sample GeoPackage with cities, a sample table of cities, a sample table of addresses, a sample CAD drawing and a sample relief grid.\n\nOnline sources shown in this video: Populated places: Natural Earth, public domain: https://www.naturalearthdata.com; OGC API demo server of pygeoapi: https://demo.pygeoapi.io.\n\nThanks to Natural Earth and pygeoapi for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "ewKL2pzWxcM",
+    "module": 2,
+    "lesson": 11,
+    "slug": "add-a-tile-layer-by-its-address",
+    "title": "Add a tile layer by its address in RustGIS",
+    "duration": 54,
+    "published": "20261223",
+    "description": "Add any tile service to your map by its address: paste the template with z, x and y, give it a name and the credit it asks for, and use it as a basemap or tick Overlay to draw it on top. The same dialog takes vector tiles, styles, PMTiles, MBTiles and GeoTIFF, and Settings has Sharp Tiles for dense screens.\n\nIn this video:\n• Paste its address: z, x and y mark each tile\n• Type: Automatic guesses it; or pick vector tiles, a style, PMTiles, MBTiles or a GeoTIFF\n• Add a name and the credit the service asks for\n• Add: the service becomes your basemap\n• Tick Overlay to draw a transparent service on top instead\n• The trails now run over the topographic map\n• Settings › Sharp Tiles on HiDPI Displays keeps tiles crisp on dense screens\n• Any tile service, as a basemap or on top: it is one dialog\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nOnline sources shown in this video: OpenTopoMap tiles (CC BY-SA), map data © OpenStreetMap contributors: https://opentopomap.org; Waymarked Trails tiles, map data © OpenStreetMap contributors: https://hiking.waymarkedtrails.org.\n\nThanks to UAECD (Bogotá Cadastre), IDECA, the OpenStreetMap contributors, OpenTopoMap and Waymarked Trails for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "o8xs0VNSuXY",
+    "module": 2,
+    "lesson": 12,
+    "slug": "vector-tiles-styles-and-zoom-range",
+    "title": "Vector tiles, styles and zoom range in RustGIS",
+    "duration": 58,
+    "published": "20261223",
+    "description": "Work with vector tiles in RustGIS: add them with a TileJSON address (which carries the tiles, zoom range and credit) or with a map style address, and set a minimum zoom to decide from which level a layer is drawn.\n\nIn this video:\n• A TileJSON is a small file that describes the service: tiles, zoom range, credit\n• They are drawn in the built-in style\n• The credit in the corner came from the TileJSON: you did not type it\n• Or a style address: here a JSON map style, recognized on its own\n• The style draws the map its own way\n• Minimum zoom: from which level the layer is drawn\n• Zoomed out, the topographic layer is not drawn yet\n• Zoom in past the minimum and it appears\n• TileJSON, styles and zoom range: you decide what shows, and when\n\nOnline sources shown in this video: OpenTopoMap tiles (CC BY-SA), map data © OpenStreetMap contributors: https://opentopomap.org; OpenFreeMap vector tiles and styles, map data © OpenStreetMap contributors: https://openfreemap.org.\n\nThanks to the OpenStreetMap contributors, OpenTopoMap and OpenFreeMap for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "QEL_cEJtNkc",
+    "module": 2,
+    "lesson": 13,
+    "slug": "a-local-pmtiles-file-inner-layers-and-reload",
+    "title": "A local PMTiles file in RustGIS: inner layers and reload",
+    "duration": 59,
+    "published": "20261223",
+    "description": "Open a local PMTiles file in RustGIS: Add Tile Layer takes its path, or use Add Data or drop it on the map. See the layers inside the file, switch them on and off, zoom to the layer, change its opacity and reload the data when the file changes.\n\nIn this video:\n• Add Tile Layer takes the file's path; its Tile Archive File… button browses for it\n• Add, and it draws right away; Add Data or dropping the file works too\n• Its arrow opens the layers inside: lots and roads, each with its own box\n• Untick the roads and only the lots are drawn\n• Right-click the file: zoom, opacity, blend, order and Reload Data\n• Lost far away? Zoom To Layer takes you back to the file\n• The map returns to the file's own extent\n• Opacity lets what is under the file show through\n• Changed the file? Reload Data reads it again, and the desktop warns you\n\nThe vector tiles were built by us from the La Candelaria lots and streets above.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "H_-Ymjm9-MQ",
+    "module": 2,
+    "lesson": 14,
+    "slug": "download-open-maps-and-find-satellite-imagery",
+    "title": "Download open maps and find satellite imagery in RustGIS",
+    "duration": 61,
+    "published": "20261223",
+    "description": "Download open maps and find satellite imagery without leaving RustGIS. Learn to bring in buildings and places from Overture Maps, streets and buildings from OpenStreetMap, administrative boundaries and other open sources, and to search STAC catalogues by date and cloud cover.\n\nIn this video:\n• Overture Maps offers buildings, places and more; pick the theme\n• Add to Map downloads what you see and it arrives as a layer\n• OpenStreetMap downloads streets, buildings and more with a preset\n• Boundaries adds a country's administrative borders\n• There are also Natural Earth, Fields of the World and Source Cooperative\n• Need satellite images? Web Data searches for them too\n• In STAC Search you pick a catalogue, dates and cloud cover\n• You get a list of scenes and their footprints on the map\n• Add one and it arrives as a raster image\n• There are explorers for Sentinel-2, Planet, Vantor and OpenAerialMap\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 2: Data and formats."
+  },
+  {
+    "id": "uUNhEgyZ1I8",
+    "module": 3,
+    "lesson": 1,
+    "slug": "move-around-the-map-by-hand",
+    "title": "Move around the map by hand in RustGIS",
+    "duration": 55,
+    "published": "20261223",
+    "description": "Learn to move around the map in RustGIS: drag, zoom, return to the full extent, walk through your views and use the zoom box, the Navigator and the magnifier. You will also see how to go to coordinates, a place or an address, and how to save your views as bookmarks.\n\nIn this video:\n• Zoom In, in the Home ribbon, takes one zoom step and the scale shows it\n• Zoom Out steps back, so you see more territory\n• Full Extent, with the Home key, shows all your layers\n• Previous and Next walk through your views\n• Zoom Box zooms to a rectangle you draw\n• The map fits just that area\n• The Navigator rotates and tilts the view and returns to north\n• The Magnifier enlarges what is under the pointer\n• By hand, by steps, by rectangle or with the magnifier: move as you like\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "0tBi3D7CDvw",
+    "module": 3,
+    "lesson": 2,
+    "slug": "zoom-to-layer-go-straight-to-any-layer",
+    "title": "Zoom To Layer in RustGIS: go straight to any layer",
+    "duration": 59,
+    "published": "20261223",
+    "description": "Jump straight to your data in RustGIS with Zoom To. Go to one layer, to several layers selected with Ctrl, or to just the features you have selected, and return to the whole world with Full Extent.\n\nIn this video:\n• Right-click Bogota lots and pick the first item: Zoom To Layer\n• The map jumps to Bogota lots and fills the screen with them\n• Full Extent shows the whole world again\n• Several layers: hold Ctrl and click each one in the panel\n• Right-click one of them: the item now reads Zoom To Layers\n• The map fits both zones, with the space between them\n• If some features are selected, they show in cyan\n• Zoom To, in the Selection group, takes you to those selected features\n• The map fits just what was selected\n• One layer, several or what is selected: Zoom To takes you there\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "eAlLVGVf_rg",
+    "module": 3,
+    "lesson": 3,
+    "slug": "rustgis-bookmarks-save-a-view-and-come-back-to-it",
+    "title": "RustGIS bookmarks: save a view and come back to it",
+    "duration": 56,
+    "published": "20261223",
+    "description": "Save a view you like as a bookmark in RustGIS and come back to it with one click. You will create bookmarks with a name and a note, manage them in a panel, and export and import them in a file to share.\n\nIn this video:\n• Bookmarks, in the Home ribbon, opens the menu: New, Manage, Import and Export\n• New Bookmark asks for a name and an optional description\n• Type Madrid and a note, then press Create\n• The bookmark keeps exactly this view, zoom included\n• Move somewhere else and save another one: here, Paris\n• Both sit in the menu, each with its own bin to delete it\n• One click on Madrid and the map returns to that view\n• Manage Bookmarks opens a panel to rename, reorder and zoom to each one\n• Import and Export carry your bookmarks in a file, to share them\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "dwUZx7x5UgI",
+    "module": 3,
+    "lesson": 4,
+    "slug": "projections-and-coordinate-systems",
+    "title": "Projections and coordinate systems in RustGIS",
+    "duration": 59,
+    "published": "20261223",
+    "description": "Understand projections and coordinate systems in RustGIS. Learn to change the map's projection, search for a system by name or code, draw the latitude and longitude grid, and see how much a projection distorts with Tissot's Indicatrix.\n\nIn this video:\n• Coordinate System… searches by name or by code\n• The map is drawn in the projection you pick\n• Graticule draws the latitude and longitude lines\n• Tissot's Indicatrix draws equal circles on the Earth to show distortion\n• In your projection they stretch or shrink: that is how much it distorts\n• The globe opens the coordinate systems explorer\n• Search by name, code, method or place\n• Filter by type, by registry and by whether it covers the map's center\n• Use puts the system in the box; confirm with Apply\n• Ctrl+K › Project Coordinate System sets it for new maps; the one you have keeps its own\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "oFFKzQ0dYfc",
+    "module": 3,
+    "lesson": 5,
+    "slug": "datum-grids-more-accuracy-when-you-change-system",
+    "title": "Datum grids in RustGIS: more accuracy when you change system",
+    "duration": 54,
+    "published": "20261223",
+    "description": "Get more accurate results when you move between datums in RustGIS. Datum grids hold the exact shift for each area; you will turn on their automatic download in Settings, see them reported in Messages, and learn what happens without a grid.\n\nIn this video:\n• Grids are files that hold the exact shift for each area\n• In Settings, the Datum Grids group downloads them for you\n• Tick Download Datum Grids: it is off by default\n• When you open a file, the desktop waits for its grid up to two minutes\n• Each download and each failure is reported in Messages, with its size\n• Untick it and the grids already downloaded stay in use\n• Without the grid, RustGIS uses another transformation and says so: up to about 10 m off\n• Datum grids: transformation accuracy, one click away\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "ogSc4jOSlZU",
+    "module": 3,
+    "lesson": 6,
+    "slug": "locate-by-coordinates-degrees-utm-or-mgrs",
+    "title": "Locate by coordinates in RustGIS: degrees, UTM or MGRS",
+    "duration": 61,
+    "published": "20261223",
+    "description": "Go to a point when you already have its coordinates: Locate › By Coordinates takes decimal degrees, degrees-minutes-seconds, UTM or MGRS. You will also see how RustGIS tells you what to fix when a value is wrong.\n\nIn this video:\n• Locate, in Home › Navigate, opens By Coordinates\n• Longitude, latitude and an optional scale\n• Type decimal degrees: longitude first, then latitude\n• Go centers the map on that point, at that scale\n• Degrees, minutes and seconds work too\n• The map jumps to Barranquilla\n• Or type a UTM or MGRS reference in the position box\n• It lands on the spot, with nothing to convert\n• If something is off, it tells you what to fix instead of guessing\n• Locate by coordinates: reach any point, in the format you have\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nParcels of Alto Prado, Barranquilla: Gerencia de Gestión Catastral, open data service https://miciudad.barranquilla.gov.co/server/rest/services/catastro/datosabiertos/FeatureServer (queried 18 Dec 2026). The service declares no usage license.\n\nThanks to UAECD (Bogotá Cadastre), IDECA and the Gerencia de Gestión Catastral of Barranquilla for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "d2TcME1yaW8",
+    "module": 3,
+    "lesson": 7,
+    "slug": "find-a-place-or-an-address-by-name",
+    "title": "Find a place or an address by name in RustGIS",
+    "duration": 55,
+    "published": "20261223",
+    "description": "Find a place or an address by name with Locate › By Place or Address. Choose a geocoder, click a result to zoom to it, and narrow an address with the street, number and city down to a single building.\n\nIn this video:\n• Locate › By Place or Address opens a search box\n• Type a name or an address\n• Search: the geocoder lists what it found\n• Geocoder: Nominatim, Photon, the Dutch Locatieserver or the US Census\n• Click the result and the map takes you right there\n• An address works the same: street, number and city\n• A street and number can narrow it to a single result: the building\n• Click it and the map zooms right to that building\n• A name or an address is all it takes to reach any place\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "kRlvL2obhYg",
+    "module": 3,
+    "lesson": 8,
+    "slug": "the-rustgis-maps-right-click-menu",
+    "title": "The RustGIS map's right-click menu",
+    "duration": 54,
+    "published": "20261223",
+    "description": "Use the map's right-click menu for quick actions on an exact spot: copy its coordinates or a GeoJSON point, center the map or zoom there, and run a Quick Analysis such as a 500 m buffer that becomes a new layer.\n\nIn this video:\n• The first row is the spot's coordinates: click it to copy them\n• Copy As GeoJSON copies the spot as a point feature\n• Center Map Here moves the view to that spot\n• The spot is now in the middle of the map\n• Zoom In Here zooms on the spot, not on the screen's center\n• The map is closer, still around your spot\n• Quick Analysis runs a tool right there: buffers, viewsheds, line of sight\n• A 500 m buffer appears around the spot, as a new layer\n• Right-click: copy, move, zoom and analyze, all from one spot\n\nData in this video: La Candelaria, Bogotá. Streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "1qHMicJskSo",
+    "module": 3,
+    "lesson": 9,
+    "slug": "coordinate-formats-in-the-rustgis-status-bar",
+    "title": "Coordinate formats in the RustGIS status bar",
+    "duration": 51,
+    "published": "20261223",
+    "description": "Read the pointer's position in the status bar in the format you need. One click cycles through decimal degrees, degrees-minutes-seconds, UTM and MGRS; RustGIS remembers your choice and uses it in the right-click menu.\n\nIn this video:\n• Move it and the numbers follow\n• Leave the map and the last position stays, dimmed, so you can click it\n• One click: decimal degrees\n• Another click: degrees, minutes and seconds\n• Then UTM, with its zone\n• And MGRS, the military grid\n• The format you pick is remembered, and it is the first row of the right-click menu\n• Keep clicking: after the layer's own format it comes back to map coordinates\n\nData in this video: La Candelaria, Bogotá. Streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "gzdlwkMiPHU",
+    "module": 3,
+    "lesson": 10,
+    "slug": "measure-and-scale-the-map",
+    "title": "Measure and scale the map in RustGIS",
+    "duration": 50,
+    "published": "20261223",
+    "description": "Measure distances and areas, read coordinates and plan routes in RustGIS. Learn to switch between metric and imperial units, to check the coordinates and the scale in the status bar, and to work out a route by car, bicycle or on foot, with distance, time and steps.\n\nIn this video:\n• Click each point and you see the total distance\n• Esc ends the measurement\n• Measure Area works out the surface of a polygon\n• The same menu switches the units: Metric or Imperial\n• Imperial turns the area into acres and the scale bar into feet\n• Back to Metric: the area and the scale bar follow\n• The scale is typed in the status bar: write 1:5000 and press Enter\n• The map zooms to exactly that scale\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "4GO3CEdN1vY",
+    "module": 3,
+    "lesson": 11,
+    "slug": "directions-stops-swap-saving-and-simulating-the-route",
+    "title": "Directions in RustGIS: stops, swap, saving and simulating the route",
+    "duration": 58,
+    "published": "20261223",
+    "description": "Plan a route without leaving the map with Directions. Choose drive, bike or walk, add up to 20 stops, swap the trip, save the route and its steps as a layer, and replay it with Simulate at up to 16× speed.\n\nIn this video:\n• It uses an outside server and tells you before it sends anything\n• Pick drive, bike or walk; you can avoid tolls, highways or ferries\n• The best route is blue, the alternatives grey, and the steps are listed\n• Add Stop adds a place on the way: up to 20 in all\n• The route now goes through your stop\n• Swap reverses the trip and works out the route again\n• Save as Layer keeps the route and its steps in your project\n• Simulate replays the route as a drive the map follows, the next maneuver on top\n• Pause, End and a 1× to 16× speed control the replay\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "w_hXBLVGIVw",
+    "module": 3,
+    "lesson": 12,
+    "slug": "the-rustgis-basemap-gallery",
+    "title": "The RustGIS basemap gallery",
+    "duration": 58,
+    "published": "20261223",
+    "description": "Change the look of your map. Learn to pick a basemap from the gallery, from the web or from another celestial body, to use your own tiles, PMTiles, MBTiles or MapLibre styles, and to apply effects: illumination, weather, brightness and contrast, and colour vision for people who can't tell some colours.\n\nIn this video:\n• Midnight is the dark one: click it\n• And the map changes at once\n• Ocean paints the sea blue and the land sand\n• The same map, with another background\n• Atlas shows green land and blue sea\n• Each background is one click away\n• Blank leaves only your data on the interface color\n• No drawn background: just your layers\n• With Blank, Paper color gives the map a fixed color, even white\n• Set it to white and the map has a plain white paper\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "HeWFcfSRC3I",
+    "module": 3,
+    "lesson": 13,
+    "slug": "stack-basemaps-and-blend-them",
+    "title": "Stack basemaps and blend them in RustGIS",
+    "duration": 49,
+    "published": "20261223",
+    "description": "Mix basemaps to get the look you want in RustGIS. Stack a second basemap on the first, then change its opacity and order, and combine them with blend modes such as Multiply, Screen and Overlay.\n\nIn this video:\n• Pick a web basemap and it replaces the current one\n• Tick Stack on the current basemaps to add instead of replace\n• The second one goes on top and hides the first\n• Right-click the top basemap: opacity, blend and order\n• Lower the opacity and both show through\n• Blend modes combine them: Multiply, Screen, Overlay\n• Multiply darkens the first map with the other one's detail\n• Two basemaps, one look: you decide the mix\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "Y7WDQoEBjJA",
+    "module": 3,
+    "lesson": 14,
+    "slug": "light-weather-and-color",
+    "title": "Light, weather and color in RustGIS",
+    "duration": 56,
+    "published": "20261224",
+    "description": "Change how the map looks with the View tab: put the sun at the hour you pick with Illumination, add haze, fog, rain or snow, and adjust brightness, contrast, saturation and sepia. You will also preview the map with color vision deficiencies and meet GPU Rendering.\n\nIn this video:\n• Illumination puts the sun where the hour you pick says\n• The shaded side is night at the hour you picked\n• Weather adds haze, fog, rain or snow\n• Fog veils the whole map; None clears it\n• Postprocessing has sliders for brightness, contrast, saturation and sepia\n• Sepia tints the whole map; Reset Effects brings it back\n• Color Vision shows how the map looks to people who can't tell some colors\n• Deuteranopia: the same map for someone who sees no green\n• GPU Rendering, in View › Display, can draw faster; it is beta and off by default\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "2uL1HpKW-_c",
+    "module": 3,
+    "lesson": 15,
+    "slug": "globe-3d-views-other-worlds-and-borders",
+    "title": "Globe, 3D views, other worlds and borders in RustGIS",
+    "duration": 56,
+    "published": "20261224",
+    "description": "Step out of the flat map. Learn to see the Earth as a globe, use the local view, add terrain, and tilt and rotate the view in 3D. You will also see how to travel to other worlds, such as the Moon or Mars, and how to change how borders are drawn with the worldview.\n\nIn this video:\n• Local is a flat view centered on your area; desktop only\n• Terrain adds relief, so you see the shape of the land\n• Tilt and rotate the view to see it in perspective\n• View Clipping hides features far from the view's center\n• Go back to the flat map whenever you want\n• For example, the Moon with its basemap\n• Or Mars\n• Worldview, in Settings, changes how the built-in borders are drawn\n• Each worldview is a different way of drawing the borders\n• Go back to Earth whenever you want\n\nOnline sources shown in this video: Terrain tiles: Terrarium tiles of the Mapzen / AWS open Terrain Tiles dataset: https://registry.opendata.aws/terrain-tiles/.\n\nThanks to the Terrain Tiles project for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "ilVT5SQi7fQ",
+    "module": 3,
+    "lesson": 16,
+    "slug": "rustgis-view-effects-stars-outlines-and-camera",
+    "title": "RustGIS view effects: stars, outlines and camera",
+    "duration": 51,
+    "published": "20261224",
+    "description": "Add visual effects to your map in RustGIS: stars and vignette on the globe, wireframe polygons, and camera effects such as tilt-shift and film grain. You will also raise a layer's draw Priority without changing the layer order.\n\nIn this video:\n• Visual Effect lists Vignette, Edges and Stars\n• Untick Stars for a plain dark background\n• Back on the flat map: this is how the polygons look\n• Wireframe draws the polygons as outlines only\n• Camera Effect: Tilt-shift and Film grain\n• Tilt-shift blurs the edges and keeps the center sharp\n• Raise Priority changes what draws on top, without touching the layer order\n• The countries now draw over the lots: the layer order is the same\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "8RrMknZAXY8",
+    "module": 3,
+    "lesson": 17,
+    "slug": "compare-two-maps-and-animate-the-view",
+    "title": "Compare two maps and animate the view in RustGIS",
+    "duration": 57,
+    "published": "20261224",
+    "description": "Compare two maps side by side and animate the view. Learn to link the views and the cursors to compare two dates or two layers, and to create a tour with keyframes that you can play and export as PNG images.\n\nIn this video:\n• Each side can show a different map\n• Unlinked, each side moves on its own\n• Link Views moves them together\n• Link Cursors shows the same point in both\n• That way you compare two dates or two layers\n• Animation, in View, turns the map into a tour you can play and export\n• Set the view and press Add to save a keyframe\n• Move the map and add another\n• RustGIS animates from one to the next; Play shows it\n• Export saves it as PNG frames in a zip; desktop only\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 3: Maps and navigation."
+  },
+  {
+    "id": "uQcwKV8MKyE",
+    "module": 4,
+    "lesson": 1,
+    "slug": "point-symbols-and-stacked-marks",
+    "title": "Point symbols and stacked marks in RustGIS",
+    "duration": 63,
+    "published": "20261224",
+    "description": "Make the points of a layer stand out in RustGIS: choose their size, shape and rotation, then stack several marks on the same point. You will build a map pin from two marks, one offset from the other, and draw each mark on its own level.\n\nIn this video:\n• Style is where Symbology lives\n• Size: how big each point is drawn\n• Shape offers circle, square, triangle, diamond, star and more\n• Pick one and every point takes it\n• Or a character from a font\n• Rotation turns each point by an angle field\n• A point can be drawn with more than one mark\n• Add Mark stacks another mark on the same point\n• Each mark has its own shape: here, a circle\n• Offset down moves it off the other, so the pair reads as a map pin\n• Draw marks in levels draws each mark on its own level, one over the other\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "TOfeFHZfPBw",
+    "module": 4,
+    "lesson": 2,
+    "slug": "polygon-fills-merging-and-fill-outside",
+    "title": "Polygon fills, merging and Fill outside in RustGIS",
+    "duration": 56,
+    "published": "20261224",
+    "description": "Go beyond a flat color for polygons in RustGIS: stack fills with hatch lines, repeated markers or gradients, or leave only the outline. You will also merge features so the inner outlines disappear, and use Fill outside to paint everything outside a study area.\n\nIn this video:\n• Add Fill stacks a fill over the color\n• Draw offers solid, hatch lines, markers and gradient\n• Hatch lines stripe the polygon: angle, spacing and line width\n• Markers repeats a symbol, such as dots\n• Gradient fades from one color to another: linear, radial, conical or from the edge\n• No Fill leaves only the outline\n• Merge features dissolves the inner outlines\n• The parcels read as one single shape\n• Fill outside paints the outside of a study area\n\nData in this video: La Candelaria, Bogotá. Lots and cadastral sectors from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "rZY36cK6AtY",
+    "module": 4,
+    "lesson": 3,
+    "slug": "line-strokes-markers-and-arrows",
+    "title": "Line strokes, markers and arrows in RustGIS",
+    "duration": 63,
+    "published": "20261224",
+    "description": "Style lines with several strokes in RustGIS: a wide dark casing with a thinner stroke over it and a dashed center line makes a road. You will offset a stroke, join junctions by levels, and draw hash marks, markers along the line and arrows with their head and tail.\n\nIn this video:\n• Add Stroke creates the first one from the symbol; more stack on it\n• A wide dark stroke with a thinner one over it: a road with a casing\n• A third one, white and dashed, marks the centre line\n• Offset moves the stroke to one side of the line\n• In levels, junctions join with no casing between streets\n• A stroke does not have to be a continuous line\n• Draw offers line, markers, hash marks and arrow\n• Hash marks: ticks at intervals, like a railway\n• Markers: a symbol along the line, or at its middle\n• Arrow draws an arrow: tail width, head width and length\n• With a head at both ends, or only one half of it\n\nData in this video: La Candelaria, Bogotá. Streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "yVKG0E76vIg",
+    "module": 4,
+    "lesson": 4,
+    "slug": "width-by-a-field-and-symbols-by-expression",
+    "title": "Width by a field and symbols by expression in RustGIS",
+    "duration": 59,
+    "published": "20261224",
+    "description": "Let a value drive the look of your symbols in RustGIS. Make lines thicker by a field such as length or road class, combine width with Graduated Colors, and set parts of a symbol per feature with expressions such as CASE WHEN and scale_linear.\n\nIn this video:\n• Width by, under the symbol, picks the field\n• With the length field, longer segments draw thicker\n• The narrowest and widest widths can be set\n• With the road class, the width follows another hierarchy\n• With Graduated Colors, the same field gives color and width\n• By Expression sets parts of the symbol per feature\n• Fill with CASE WHEN: green when the parcel is large\n• Outline width thickens the outline of heritage parcels\n• On points, Size with scale_linear by altitude\n• Fill adds another color by the kind of place\n\nData in this video: La Candelaria, Bogotá. Lots, streets and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "KqOv-mBXDIk",
+    "module": 4,
+    "lesson": 5,
+    "slug": "unique-values-and-editing-the-classes",
+    "title": "Unique values and editing the classes in RustGIS",
+    "duration": 63,
+    "published": "20261224",
+    "description": "Give every category its own color in RustGIS with Unique Values. Classify parcels, points and lines by a field, then edit each class: its label, its color, its order, and group two classes into a single legend entry.\n\nIn this video:\n• Unique Values gives each category a color\n• Field lists the layer's fields\n• Pick use and press Apply: one class per value\n• With points it works the same, by kind of place\n• And with lines, by street type\n• Each class has a color and a label\n• The legend label is edited in the list\n• And the color, with the color picker\n• Order switches to As listed: ▲ and ▼ move the classes\n• Two classes group into a single entry\n• By name returns to alphabetical order\n\nData in this video: La Candelaria, Bogotá. Lots, streets and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "iiIGTAy6UgI",
+    "module": 4,
+    "lesson": 6,
+    "slug": "graduated-colors-and-proportional-symbols",
+    "title": "Graduated colors and proportional symbols in RustGIS",
+    "duration": 59,
+    "published": "20261224",
+    "description": "Color a numeric field by classes in RustGIS with Graduated Colors, and choose how the classes are cut: quantile, number of classes or Head/Tail Breaks. You will also draw proportional symbols by a field and compare scaling by radius and by area.\n\nIn this video:\n• Pick the numeric field, here the height\n• Method decides how the classes are cut\n• Quantile: each class with the same number of parcels\n• Classes changes how many classes there are\n• Head/Tail Breaks: few classes for very uneven values\n• Proportional draws the size by a field\n• The largest symbol size is set\n• In Graduated Colors, the size is separate\n• Size by adds size to the style: field, values and sizes\n• Scaling by radius or by area changes the perception\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "87C_yFad7pw",
+    "module": 4,
+    "lesson": 7,
+    "slug": "color-ramps-and-reusable-styles",
+    "title": "Color ramps and reusable styles in RustGIS",
+    "duration": 63,
+    "published": "20261224",
+    "description": "Pick the color scale of your classes in RustGIS: sequential, diverging and qualitative ramps, perceptually uniform ones, or your own palette from a file. You will invert a ramp, save a good style from a layer, and apply it to another layer with one click.\n\nIn this video:\n• They are grouped: sequential, diverging, qualitative\n• The perceptually uniform ones read the same for everyone\n• Add Color Ramp File adds your own palette\n• The custom ramp colors the classes\n• Invert Color Ramp reverses the color order\n• A good style is saved to reuse it\n• Styles collects the project's styles\n• New Style From Layer saves the layer's style\n• Another layer of the same kind arrives unstyled\n• Styles now offers the saved style\n• One click and the layer takes it\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "BqZ1jREofck",
+    "module": 4,
+    "lesson": 8,
+    "slug": "raster-color-stretch-rgb-and-classify",
+    "title": "Raster color in RustGIS: Stretch, RGB and Classify",
+    "duration": 47,
+    "published": "20261224",
+    "description": "Control how a raster is colored in RustGIS. Paint one band in grey with Stretch and Percent Clip, build a color-infrared image with RGB and Band Combination, and group the values into color classes with Classify.\n\nIn this video:\n• Symbology offers Stretch, RGB, Classify and more\n• The pane shows which band goes to each channel\n• Stretch paints a single band in grey\n• Stretch Type decides the range of values\n• Percent Clip trims the extremes and adds contrast\n• RGB with Band Combination: color infrared, vegetation in red\n• Classify groups the values into color classes\n\nImagery: 2025 urban orthophoto of Bogotá around the Plaza de Bolívar, from the open ImageServer of Catastro Bogotá (https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer, queried 21 Dec 2026). The service declares no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "-HmCBpKhRB0",
+    "module": 4,
+    "lesson": 9,
+    "slug": "shaded-relief-and-polygons-in-3d",
+    "title": "Shaded relief and polygons in 3D in RustGIS",
+    "duration": 50,
+    "published": "20261224",
+    "description": "Turn elevation into a lit relief in RustGIS with Shaded Relief: exaggerate the terrain, move the light with Azimuth and add cast shadows. You will also raise polygons in 3D by their height with Extrusion and color them by that same height.\n\nIn this video:\n• Shaded Relief turns it into an illuminated relief\n• Exaggeration enhances the terrain shapes\n• Azimuth moves the light around the relief\n• Cast shadows adds the cast shadows\n• A polygon with a height can rise in 3D\n• Extrusion lifts each parcel by its height\n• Tilt and rotate the map to see the volume\n• With graduated colors, height also shows in color\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nComputed or edited by us from that data: the relief grid, interpolated from the UAECD contour lines.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "tGIKF6p26us",
+    "module": 4,
+    "lesson": 10,
+    "slug": "pie-and-bar-charts-and-point-aggregation",
+    "title": "Pie and bar charts and point aggregation in RustGIS",
+    "duration": 60,
+    "published": "20261224",
+    "description": "Summarize several fields over each polygon with pie and bar charts in RustGIS, and set their size. Then tame thousands of points with aggregation: hexagons colored by count, a heat map, clusters and displacement.\n\nIn this video:\n• The chart appears, and the panel shows its field, color and size\n• Kind switches the chart between pie and bar\n• Size sets a fixed size or scales it by the sum\n• Add field brings in more fields to compare\n• Remove takes the chart off and the layer style stays as it was\n• Aggregation, on the Style ribbon, redraws thousands of points to show density\n• Hexagons counts the points per cell and colors by amount\n• Heat Map shows the density as a color glow\n• Clusters merges nearby points and shows how many there are\n• Displacement spreads out the points that overlap\n\nData in this video: La Candelaria, Bogotá. Street trees and cadastral sectors from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "PHax5im4vHc",
+    "module": 4,
+    "lesson": 11,
+    "slug": "scale-transparency-blend-and-swipe",
+    "title": "Scale, transparency, blend and swipe in RustGIS",
+    "duration": 59,
+    "published": "20261224",
+    "description": "Control when and how a layer shows in RustGIS: set the scales where it appears, keep widths proportional with a reference scale, and use transparency and Layer Blend to see what lies beneath. You will finish by comparing layers with Swipe.\n\nIn this video:\n• Out Beyond and In Beyond set the scales where the layer shows\n• Reference scale keeps widths proportional to the map\n• Zooming out, the style follows the same rule\n• A parcel layer under an orthophoto\n• Style gathers the layer's appearance controls\n• Transparency shows what lies beneath: the parcels\n• Layer Blend mixes the layer with those below\n• Without transparency, the orthophoto covers the parcels\n• Swipe shows the layer only on one side of a divider\n• Moving the divider shows more or less of what lies beneath\n\nData in this video: La Candelaria, Bogotá. Lots and streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nImagery: 2025 urban orthophoto of Bogotá around the Plaza de Bolívar, from the open ImageServer of Catastro Bogotá (https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer, queried 21 Dec 2026). The service declares no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "1wgi0cTP2MU",
+    "module": 4,
+    "lesson": 12,
+    "slug": "masking-and-layer-properties",
+    "title": "Masking and layer properties in RustGIS",
+    "duration": 58,
+    "published": "20261224",
+    "description": "Limit where a layer is drawn in RustGIS with Masking: show streets only inside a polygon layer, or show a layer only where a raster is above a value. Then review Layer Properties: Source, Display, Query and Time.\n\nIn this video:\n• Masking shows a layer only inside another layer's polygons\n• Pick the polygon layer and the streets show only inside it\n• With a raster, the mask uses a range of its values\n• Type the minimum and press Mask by Values\n• The barrios show only where the terrain is above that value\n• Layer Properties gathers the layer's settings in one pane\n• Source: where the layer comes from, its fields and extent\n• Display: scale, transparency, mask and extrusion\n• Query: the SQL clause the features must match\n• Time: binds the layer to the time slider by a date field\n\nData in this video: La Candelaria, Bogotá. Lots, streets and cadastral sectors from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nComputed or edited by us from that data: the relief grid, interpolated from the UAECD contour lines and the mask polygon (drawn by us).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 4: Symbology."
+  },
+  {
+    "id": "ypAOJGi78Ok",
+    "module": 5,
+    "lesson": 1,
+    "slug": "label-a-layer",
+    "title": "Label a layer in RustGIS",
+    "duration": 53,
+    "published": "20261225",
+    "description": "Put names on your map in RustGIS: turn on labels for a layer and open its Labeling pane. You will choose the field that gives the text, then set its size, color and font.\n\nIn this video:\n• The Labeling tab gathers everything about labels\n• Label shows the name of every feature of the layer\n• Properties opens the layer's Labeling pane\n• The pane has four tabs: Content, Symbol, Position and Range\n• Content picks the field whose value shows as the label\n• In Symbol, Size sets how large the text is\n• Color opens a picker for the color of the text\n• Font lists the installed fonts, and you can search by name\n• The layer is labeled with the field, size, color and font chosen\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "fH3409BPDIU",
+    "module": 5,
+    "lesson": 2,
+    "slug": "make-labels-readable",
+    "title": "Make labels readable in RustGIS",
+    "duration": 49,
+    "published": "20261225",
+    "description": "Make labels easy to read over any background in RustGIS. Add a halo, set the letter spacing, put a rectangle behind the text with its fill, outline, padding and rounded corners, and wrap long names into aligned lines.\n\nIn this video:\n• In Symbol, Halo draws an outline around the letters\n• With Halo on, the letters stand out from the background\n• Halo width thickens the outline when more is needed\n• Letter spacing sets the letters apart\n• Background puts a rectangle behind the text\n• Fill, Outline and Padding adjust it; Corner radius rounds it\n• Wrap at and Wrap length break a long name into lines\n• Line alignment lines them up left, centered or right\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "-vK4MusNxWU",
+    "module": 5,
+    "lesson": 3,
+    "slug": "point-labels-place-offset-and-by-hand",
+    "title": "Point labels in RustGIS: place, offset and by hand",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Place the labels of a point layer where you want them. Pick the side of the point in the Position grid, nudge the name with offsets, or drag it by hand with Move Label and reset the moved names when you are done.\n\nIn this video:\n• In Position, the grid picks the side of the point for the name\n• Above Right puts it above and to the right of the point\n• Offset right and Offset down nudge it in points; negative goes up\n• Move Label, on the ribbon, lets you drag a name by hand\n• The name stays where you drop it\n• When the map moves, that name keeps its place against the point\n• Reset Moved puts the moved names back\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "P9DRFMIZ5R4",
+    "module": 5,
+    "lesson": 4,
+    "slug": "line-labels-along-the-line",
+    "title": "Line labels in RustGIS: along the line",
+    "duration": 49,
+    "published": "20261225",
+    "description": "Label lines so the name follows them: place the text along the line, rotate it parallel to the segment, set its distance and side, and bend the letters with Curved. Bold and italic work on lines too.\n\nIn this video:\n• In Position, Along lines places the name on the line\n• Parallel turns the text like the line segment it sits on\n• Distance moves the text off the line, in points\n• Above and Below pick the side of the line it falls on\n• Curved bends the letters to follow the line's curves\n• Size and color work just as they do for points\n• Bold thickens the letters on a line as well\n• Italic slants them; both combine with curved text\n\nData in this video: La Candelaria, Bogotá. Streams from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 22 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "LUy2YowB3ZQ",
+    "module": 5,
+    "lesson": 5,
+    "slug": "line-labels-repeat-ends-and-other-places",
+    "title": "Line labels in RustGIS: repeat, ends and other places",
+    "duration": 47,
+    "published": "20261225",
+    "description": "Label long lines such as streets properly: set the name parallel to the street, repeat it at a distance you choose, let the text overhang the line ends, and let RustGIS try other places along the line when the first one does not fit.\n\nIn this video:\n• With the map closer, each street stretch looks longer\n• Parallel sets the name on the street and turns it with it\n• Repeat writes the name again every set distance\n• The interval is in points: fewer points, more repeats\n• Set how far past the line's ends lets the text overhang the line\n• Without Repeat, each stretch carries its name once\n• Try other places along the line looks for another stretch if the first won't fit\n\nData in this video: La Candelaria, Bogotá. Streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "ztJH_vwuY6o",
+    "module": 5,
+    "lesson": 6,
+    "slug": "classes-and-sql-different-labels-by-type",
+    "title": "Classes and SQL in RustGIS: different labels by type",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Give different labels to different types of features with label classes in RustGIS. Write an SQL condition for each class and give each its own style: museums in bold, schools in italic, each with its own look.\n\nIn this video:\n• A class groups the labels that share a style and a condition\n• In SQL Query you write the condition the places must meet\n• Apply leaves labeled only the places that meet it\n• Each class has its own style: here, museums in bold\n• New adds another class, with its own condition and style\n• This one labels the schools, and the museums keep theirs\n• The schools get another style, such as italic\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "nF0XUfhE4Q4",
+    "module": 5,
+    "lesson": 7,
+    "slug": "expressions-text-size-and-color-per-place",
+    "title": "Expressions in RustGIS: text, size and color per place",
+    "duration": 48,
+    "published": "20261225",
+    "description": "Compute labels from expressions in RustGIS: join the name to a rounded altitude, size each label by a formula, pick its color by type, rotate all of them, and transform the text with functions such as upper.\n\nIn this video:\n• By Expression offers four boxes: text, size, color and angle\n• Text joins the name to the rounded altitude: name (altitude m)\n• Size works out each label's points from the altitude\n• Color picks a shade by type: red for museums, blue for the rest\n• Angle turns all the labels by the degrees you give\n• A small change in the size formula changes every label\n• Functions, such as upper, transform each place's text\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "aDikxXnXzEM",
+    "module": 5,
+    "lesson": 8,
+    "slug": "scale-range-labels-only-between-two-scales",
+    "title": "Scale range in RustGIS: labels only between two scales",
+    "duration": 52,
+    "published": "20261225",
+    "description": "Show labels only between two scales in RustGIS. Out Beyond hides them when you zoom out past a scale, In Beyond hides them when you zoom in too far, and Clear Limits brings them back at every scale.\n\nIn this video:\n• In Range, four lists set between which scales they show\n• Out Beyond hides labels once you zoom out past a scale\n• With 1:10,000, at this scale the labels are still visible\n• Zooming out past 1:10,000, they disappear\n• Zooming back in, they appear again\n• In Beyond does the opposite: it hides labels once you zoom in past a scale\n• With 1:1,000, zooming in too far makes the labels stop showing\n• Clear Limits removes the limits and the labels return at every scale\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "DhNYQGAdHOI",
+    "module": 5,
+    "lesson": 9,
+    "slug": "when-a-label-doesnt-fit",
+    "title": "When a label doesn't fit in RustGIS",
+    "duration": 51,
+    "published": "20261225",
+    "description": "Decide what RustGIS does when a label does not fit: show all labels, try other sides of the point, stack the text on two lines, make the label smaller, or move crowded labels apart.\n\nIn this video:\n• In Position, four boxes say what to do when a label doesn't fit\n• Show all labels draws every label, even if they overlap\n• Turned off, the program leaves out those that don't fit; these boxes avoid that\n• Try other places round the point tries the other sides of the point\n• Stack the text splits the name into two lines so it fits\n• Make the label smaller shrinks it until it fits\n• Move crowded labels apart nudges them away from each other\n• Direction, Most lines and Line from fine-tune how the labels are moved apart\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "_fznlkpq5Lw",
+    "module": 5,
+    "lesson": 10,
+    "slug": "callouts-a-line-from-the-label-to-its-point",
+    "title": "Callouts in RustGIS: a line from the label to its point",
+    "duration": 47,
+    "published": "20261225",
+    "description": "Tie moved labels to their points with callouts in RustGIS. Turn them on, choose the line style, underline the name, and see how a larger offset and a different side re-lay the lines.\n\nIn this video:\n• At the end of Position, Callouts draws a line from the label to its point\n• Turned on, each moved label is tied to its point\n• Callout line picks the style of that line\n• Underline underlines the name and joins it to the point in one stroke\n• With Simple and a larger offset, the lines get longer\n• And changing the side of the point re-lays the lines\n• With Callouts off, the labels go back to having no line\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "aCwlltf5mFo",
+    "module": 5,
+    "lesson": 11,
+    "slug": "moving-crowded-labels-apart",
+    "title": "Moving crowded labels apart in RustGIS",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Untangle a layer with thousands of points by moving crowded labels apart in RustGIS. Choose the direction they may move, limit the number of rows, and set the distance from which the line to the point appears.\n\nIn this video:\n• In Position, Move crowded labels apart spreads them so they don't overlap\n• Turned on, the labels move apart and each one is tied to its point\n• Direction decides which way they may move apart\n• Across moves them only sideways, never up or down\n• Most lines limits how many rows they spread into\n• Line from sets the distance from which the line to the point appears\n• Turned off, they end up on top of each other again\n\nData in this video: La Candelaria, Bogotá. Street trees from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "d4FsDF9k90k",
+    "module": 5,
+    "lesson": 12,
+    "slug": "who-wins-labels-weight-and-priority",
+    "title": "Who wins in RustGIS labels: weight and priority",
+    "duration": 45,
+    "published": "20261225",
+    "description": "Decide whose labels win when two layers compete for the same space in RustGIS. Set a weight per layer, and inside a layer rank labels with a priority field, lowest value first or not.\n\nIn this video:\n• In Position, Weight says how much each layer counts against the others\n• With weight 1, the streets give up their place\n• And with weight 9, the places keep the spot\n• Inside a layer, Priority field ranks the labels by a field\n• With a numeric field as priority, that field decides who wins\n• Lowest value first gives the advantage to the shortest streets\n• Without that box, the longest ones win\n\nData in this video: La Candelaria, Bogotá. Streets and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "S1klSIQDPZw",
+    "module": 5,
+    "lesson": 13,
+    "slug": "free-space-obstacles-and-weights",
+    "title": "Free space in RustGIS: obstacles and weights",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Keep labels off a layer in RustGIS by turning it into an obstacle. Compare layer weights, find the labels that found no place with View Unplaced, review all weights in one window and set the clearance around each label.\n\nIn this video:\n• Labels keep off this layer turns a layer into an obstacle for labels\n• With weight 5, labels of weight 5 or less don't go over its lines\n• View Unplaced, in Labeling, marks the labels that found no place\n• The weight of the places layer decides if it can go over the obstacle\n• With weight 9, above the obstacle's, the labels come back\n• All weights gathers label and obstacle weights in one window\n• Clearance leaves a margin, in points, around each label\n\nData in this video: La Candelaria, Bogotá. Streets and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "okZUldqC7O8",
+    "module": 5,
+    "lesson": 14,
+    "slug": "controlling-the-maps-labels-pause-and-lock",
+    "title": "Controlling the map's labels in RustGIS: Pause and Lock",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Control the map's labels while you work: Pause stops drawing them so you can navigate faster, and Lock keeps the placement they already have until you release it.\n\nIn this video:\n• On Labeling, the Map Labeling group holds Lock, Pause and View Unplaced\n• Pause stops drawing the labels so you can navigate faster\n• With Pause on, the map moves with no labels and runs smoother\n• Pressing Pause again brings the labels back\n• Lock keeps the placement the labels already have\n• When the map moves, each label keeps its side and its place\n• When Lock is released, they are placed again by what's on screen\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "MOL9A01PV-k",
+    "module": 5,
+    "lesson": 15,
+    "slug": "annotations-labels-turned-into-a-layer",
+    "title": "Annotations in RustGIS: labels turned into a layer",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Turn labels into data in RustGIS with Convert: an annotation layer appears with one point per label, its table keeps each text, and the annotations stay on their own when the original layer is off.\n\nIn this video:\n• Convert, on Labeling, turns them into data with a layer of their own\n• An annotation layer appears, with one point for each label\n• Its table keeps the text of each label\n• Each table row is one label, and it can be selected\n• With the original layer off, the annotations show on their own\n• When the map moves, the annotations move with it\n• With both layers on, the labels and the annotations are drawn together\n\nData in this video: La Candelaria, Bogotá. Places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 5: Labels and annotations."
+  },
+  {
+    "id": "-E220_I4rX4",
+    "module": 6,
+    "lesson": 1,
+    "slug": "open-the-attribute-table-and-read-it",
+    "title": "Open the attribute table and read it in RustGIS",
+    "duration": 45,
+    "published": "20261225",
+    "description": "Open the attribute table of a layer in RustGIS and read it: each feature is a row. You will sort a column, filter rows by text, and pick rows to light them up on the map or show only the selected ones.\n\nIn this video:\n• On Home, the Attributes button opens the table of the active layer\n• The table docks under the map; Feature ID numbers each row\n• One click on a header sorts from lowest to highest\n• A second click reverses the order, and a third one removes it\n• Filter rows keeps only the rows that contain the text\n• When you pick rows, their lots light up on the map\n• Selected only shows just the rows you picked\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "PCtMMZ_A1qo",
+    "module": 6,
+    "lesson": 2,
+    "slug": "table-columns-hide-move-and-rename",
+    "title": "Table columns in RustGIS: hide, move and rename",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Arrange the columns of the attribute table in RustGIS: hide the ones you do not need, move them left or right, bring them back, and rename a column's title without touching the field itself.\n\nIn this video:\n• Right-click a header to open the menu of that column\n• Hide Column hides it; the data and the map don't change\n• Move Left and Move Right change the order of the columns\n• The column moves and the others settle around it\n• The bar counts the hidden columns; one click shows them all\n• Rename Column changes the title you see, not the field\n• The header's tooltip still shows the field's real name\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "IMKxFBBomgc",
+    "module": 6,
+    "lesson": 3,
+    "slug": "moving-around-the-table-editing-a-cell-and-detaching-it",
+    "title": "Moving around the table, editing a cell and detaching it in RustGIS",
+    "duration": 47,
+    "published": "20261225",
+    "description": "Move around the attribute table with the arrow keys, edit a cell by typing a new value, and detach the table into a window of its own, handy with two screens. The same rows stay selected on the map.\n\nIn this video:\n• The arrow keys move it without changing the selection\n• Enter, or a double click, opens the cell for editing\n• Type the new value in the cell\n• Click another cell and the value is applied to the layer\n• Detach moves the table to a window of its own, handy with two screens\n• It's the same table: a row picked here is picked on the map too\n• Attach, or closing the window, puts it back under the map\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "iVWH5pJZaQQ",
+    "module": 6,
+    "lesson": 4,
+    "slug": "the-row-menu-of-the-table",
+    "title": "The row menu of the table in RustGIS",
+    "duration": 50,
+    "published": "20261225",
+    "description": "Use the row menu of the attribute table in RustGIS: pick several rows, copy them, zoom the map to them, remove one from the selection, delete the picked rows from the layer and undo it.\n\nIn this video:\n• Pick several rows with Ctrl and click: the map lights up their lots\n• Right-click a row and the menu acts on every row you picked\n• Copy sends the picked rows to the clipboard and says how many it copied\n• Zoom To brings the map to the rows you picked\n• Remove This Row takes just one row out of the selection\n• Right-click a row that isn't picked and it is picked alone first\n• Delete removes the picked rows from the layer\n• Undo brings the rows back\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "uXr6w-5BtTk",
+    "module": 6,
+    "lesson": 5,
+    "slug": "summarising-a-column-statistics-and-infographics",
+    "title": "Summarising a column in RustGIS: Statistics and Infographics",
+    "duration": 53,
+    "published": "20261225",
+    "description": "Summarize a column without building a new table: Statistics gives count, sum, mean, minimum, maximum and deviation, and works on just the selected rows. You will also read the Infographics of what is in view and open a chart of the layer.\n\nIn this video:\n• Right-click the header and choose Statistics…\n• It gives the count, empty values, sum, mean, minimum, maximum and deviation\n• On a text column it gives the count, empty values and distinct values\n• With Selected only on, the calculation uses just the rows you picked\n• The window confirms it: they are the 3 rows you picked\n• Infographics sums up what you see: how many features and their totals\n• Zoom in and the summary counts only what stays in view\n• Chart this layer… offers bar and scatter charts\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "b6R73jrifsk",
+    "module": 6,
+    "lesson": 6,
+    "slug": "pop-ups-which-layers-answer-a-click",
+    "title": "Pop-ups in RustGIS: which layers answer a click",
+    "duration": 45,
+    "published": "20261225",
+    "description": "Choose which layers answer a click on the map with Identify: only the topmost layer, all visible layers, or the layer picked in the Layers pane. You will step through the features under the click, zoom to one, and turn pop-ups off.\n\nIn this video:\n• On Home, Identify chooses which layers answer the click\n• Topmost Layer shows only the feature of the layer on top\n• Visible Layers adds everything under the click\n• The arrows step from one feature to the next; here, the lot\n• The magnifier brings the map to the feature in the window\n• Selected in Layers asks only the layer picked in the Layers pane\n• No Pop-ups turns the window off: a click opens nothing\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "J5lPeGZr63U",
+    "module": 6,
+    "lesson": 7,
+    "slug": "selecting-on-the-map-click-and-rectangle",
+    "title": "Selecting on the map in RustGIS: click and rectangle",
+    "duration": 46,
+    "published": "20261225",
+    "description": "Select features straight on the map in RustGIS: click one, drag a box, add with Shift, remove with Ctrl, clear the selection, and leave the tool with Esc.\n\nIn this video:\n• On Home, Select turns on the selection tool\n• A click picks the lot drawn on top\n• Dragging draws a box and picks every lot it touches\n• With Shift, a click adds another lot to the selection\n• With Ctrl, a click takes the lot you touch out of the selection\n• Clear removes the whole selection at once\n• Esc ends the tool and puts the pointer back on Pan\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "guJy0Yhz4z0",
+    "module": 6,
+    "lesson": 8,
+    "slug": "selecting-with-a-polygon-a-lasso-and-a-radius",
+    "title": "Selecting with a polygon, a lasso and a radius in RustGIS",
+    "duration": 48,
+    "published": "20261225",
+    "description": "Select with a freehand shape: draw a polygon vertex by vertex, drag a lasso, or type a radius in meters and click the center. You can also drag from the center to an edge to set the radius.\n\nIn this video:\n• With Polygon, each click places a vertex of the outline\n• A click on the first vertex closes the outline and picks the lots\n• With Lasso you draw the outline by hand, dragging\n• When you let go, the lots inside the stroke are picked\n• With Radius a box appears to type the distance\n• Type 120 m, click the centre and the lots in the circle are picked\n• You can also drag from the centre to an edge: the drag sets the radius\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "ojQe_vWGjWM",
+    "module": 6,
+    "lesson": 9,
+    "slug": "selecting-by-attributes",
+    "title": "Selecting by attributes in RustGIS",
+    "duration": 52,
+    "published": "20261225",
+    "description": "Pick features by their values with Select By Attributes: build a condition with the field, operator and value buttons, check it, count the matches and choose whether it replaces, adds to, removes from or narrows the selection.\n\nIn this video:\n• The field and operator buttons build the condition without typing\n• Values lists the values the field holds\n• The window checks the condition and counts the rows that match it\n• With AND you add another condition, and the count adjusts\n• Functions adds the functions of the expression language\n• Selection Type decides whether the query replaces, adds, removes or narrows\n• Apply picks the lots on the map and says how many\n• The table marks the same rows: 22 of 3,881\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "sgyB66Qk_S8",
+    "module": 6,
+    "lesson": 10,
+    "slug": "selecting-by-location",
+    "title": "Selecting by location in RustGIS",
+    "duration": 55,
+    "published": "20261225",
+    "description": "Select by position with Select By Location: pick the features of one layer that intersect, contain, lie within or are within a distance of another layer, and invert the result to get the features left outside.\n\nIn this video:\n• Input Features is the layer you want to pick rows from\n• Selecting Features is the layer used as the reference\n• Relationship sets how they relate: intersects, contains, within, or at a distance\n• With Within a distance, type the distance and choose its units\n• Here: lots within 60 meters of a place, new selection\n• Run picks 1,233 lots and paints them on the map\n• Invert set to Yes picks the opposite: the ones left outside\n• Result: the other 2,648 lots, adding up to all 3,881\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "hFQ-BxrLZfw",
+    "module": 6,
+    "lesson": 11,
+    "slug": "using-the-selection",
+    "title": "Using the selection in RustGIS",
+    "duration": 47,
+    "published": "20261225",
+    "description": "Work with what you selected: zoom to it, switch the selection to its opposite, and copy the selected rows into a new layer with Layer From Selection. Clear the selection and the new layer keeps its rows.\n\nIn this video:\n• Zoom To takes the map to the picked rows\n• On the Data tab, the Selection group has more actions\n• Switch inverts the selection: now it is the other 3,857 rows\n• Another Switch returns to the 24 warehouses\n• Layer From Selection copies those rows into a new layer\n• With Lotes turned off, the new layer shows only the warehouses\n• Clear removes the selection; the new layer keeps the rows\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "M0OvNQZobdk",
+    "module": 6,
+    "lesson": 12,
+    "slug": "definition-query-hiding-rows",
+    "title": "Definition Query in RustGIS: hiding rows",
+    "duration": 55,
+    "published": "20261225",
+    "description": "Hide the rows you do not need with a Definition Query: write a condition, see how many rows match, and the map and statistics use only those. Hidden rows are not selected by later queries until you clear the query.\n\nIn this video:\n• You write a condition and the window says how many rows match: 24 of 3,881\n• Apply: the map draws only those 24 and the layer is renamed filtered\n• The statistics count 24 rows and report 3,857 hidden\n• Select By Attributes with superficie › 0 would match all 3,881 rows\n• But on Apply it picks only 24: hidden rows are not selected\n• Clear on Query brings the 3,881 rows back to the map\n• With no query, the same condition picks all 3,881\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "PIcDYE746qQ",
+    "module": 6,
+    "lesson": 13,
+    "slug": "writing-conditions",
+    "title": "Writing conditions in RustGIS",
+    "duration": 51,
+    "published": "20261225",
+    "description": "Write conditions that work: compare a field with a value, combine with AND and OR, use LIKE with %, IN with a list, IS NULL for empty fields and NOT to negate. An incomplete condition is flagged in red and will not apply.\n\nIn this video:\n• AND requires both conditions at once: 347 rows\n• OR accepts either one, and LIKE with % matches the start of the text\n• IN compares against a list of values: 420 rows\n• IS NULL finds the empty fields: 570 lots with no use\n• NOT negates the condition that follows it: 131 rows\n• If the condition is incomplete, the window says so in red and will not apply\n• With a valid condition, Apply picks the 347 rows on the map\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "cotqalXwCHw",
+    "module": 6,
+    "lesson": 14,
+    "slug": "adding-and-calculating-a-field",
+    "title": "Adding and calculating a field in RustGIS",
+    "duration": 53,
+    "published": "20261225",
+    "description": "Add a new field to a layer and fill it with an expression: choose its name and type, then use Calculate Field with a preview of the first results. The new field is calculated for every row when nothing is selected.\n\nIn this video:\n• You give it a name: area_total\n• And you choose its type: Long, Double, Text, Boolean, Date or Date and time\n• Add creates the field, empty, and the layer is left with unpublished edits\n• Calculate Field fills the field with an expression; typing suggests the fields\n• Write superficie * pisos and a preview shows the first results\n• Calculate applies the expression to every row, since nothing is selected\n• The table shows area_total: 53.9 × 1, 1,038.9 × 2, 0 × 0\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "8v1jOqQFKl0",
+    "module": 6,
+    "lesson": 15,
+    "slug": "text-and-logic-functions",
+    "title": "Text and logic functions in RustGIS",
+    "duration": 49,
+    "published": "20261225",
+    "description": "Clean and combine text with functions in the field calculator: upper, coalesce for empty values, if for a condition, concat, substr, replace and trim. You will see how a || with an empty field can empty the whole result, and how coalesce fixes it.\n\nIn this video:\n• coalesce() replaces the empty value: the third lot becomes Sin uso\n• if() chooses by a condition: Alto from 2 floors up, otherwise Bajo\n• concat() joins texts, and treats an empty field as empty text\n• substr() cuts a text: the first 6 characters of the code\n• replace() swaps one part of a text for another\n• trim() removes spaces. Careful: with || an empty field makes the whole result empty\n• With coalesce() applied, the etiqueta field no longer has empty values\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "XfnaAcq1OuY",
+    "module": 6,
+    "lesson": 16,
+    "slug": "numeric-and-measurement-functions",
+    "title": "Numeric and measurement functions in RustGIS",
+    "duration": 51,
+    "published": "20261225",
+    "description": "Measure and round with numeric functions: line_length in kilometers, area in hectares, perimeter in meters, round, clamp, scale_linear and abs. You will calculate the hectares of each lot into the table.\n\nIn this video:\n• round() rounds: superficie with 0 decimals\n• clamp(low, x, high) keeps x between two limits: 100 and 1000\n• scale_linear() maps one range to another: 0 to 5000 onto a scale of 0 to 100\n• On polygons, area('ha') measures each lot in hectares\n• perimeter('m') measures the outline in meters\n• abs() gives the value without sign: the distance from the height to 3\n• With round(area('ha'), 3) calculated, the table shows each lot's hectares\n\nData in this video: La Candelaria, Bogotá. Lots and streets from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "yHPItDgQ97Y",
+    "module": 6,
+    "lesson": 17,
+    "slug": "calculating-the-geometry",
+    "title": "Calculating the geometry in RustGIS",
+    "duration": 49,
+    "published": "20261225",
+    "description": "Store the size of each polygon in a field with Calculate Geometry: choose area or perimeter, the unit and a field name, and fill the field measured on the ellipsoid, for every row or only for the selected one.\n\nIn this video:\n• Calculate Geometry stores in a field what each polygon measures\n• Property: the area or the perimeter\n• Unit: square metres, square kilometres, hectares, acres…\n• Choose Hectares and a new field name: area_ha\n• Calculate fills area_ha in all 3,881 rows, measured on the ellipsoid\n• With one row picked, Features lets you calculate only that one: Selected (1)\n• Perimeter in meters: only the picked row gets a value\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "LOB6IBoAzug",
+    "module": 6,
+    "lesson": 18,
+    "slug": "converting-text-to-a-date",
+    "title": "Converting text to a date in RustGIS",
+    "duration": 60,
+    "published": "20261225",
+    "description": "Turn text that looks like a date into a real date. Open a CSV whose date column arrived as text, use Convert to Date with the format dd/mm/yyyy, and see the column sort in chronological order.\n\nIn this video:\n• Sorted as text, 01/12/2000 lands before 03/12/2006 but also before 02/07/2013\n• The column menu offers Convert to Date and Convert to Date and Time\n• The window asks what the text means: dates are never guessed\n• Include two-digit years accepts two-digit years, within a 100-year window\n• You pick DD/MM/YYYY and see how the first examples turn out\n• Convert changes the column to a date: it now reads year-month-day\n• Sorted as a date, it comes out in chronological order\n\nPredios table: twelve real properties of La Candelaria (address, qualification date, areas), from the Predio table of the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data, queried 18 Dec 2026). The date is text on purpose, to convert it in the video. No owner data.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "ma1QqUSNw4I",
+    "module": 6,
+    "lesson": 19,
+    "slug": "a-table-with-no-map-editing-and-calculating-it",
+    "title": "A table with no map in RustGIS: editing and calculating it",
+    "duration": 55,
+    "published": "20261225",
+    "description": "Work with a table that has no map: open it from Standalone Tables, edit its cells, add a row and a column, and fill the new column with an expression, such as the ratio of built area to land area.\n\nIn this video:\n• Attribute Table opens it below the map: 12 properties with their areas\n• On the Edit tab, editing is on: the table is edited like a layer\n• Double-click a cell and type the new value: 250\n• Moving to another cell completes the change\n• The first icon adds a row: there are now 13\n• The field icon adds a new column: razon\n• The calculator icon fills it with an expression over every row\n• area_construida / area_terreno: each property's ratio, with no map at all\n\nPredios table: twelve real properties of La Candelaria (address, qualification date, areas), from the Predio table of the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data, queried 18 Dec 2026). The date is text on purpose, to convert it in the video. No owner data.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  },
+  {
+    "id": "7C_uKXZg9F4",
+    "module": 6,
+    "lesson": 20,
+    "slug": "selecting-and-filtering-a-table-with-no-map",
+    "title": "Selecting and filtering a table with no map in RustGIS",
+    "duration": 56,
+    "published": "20261225",
+    "description": "Select and filter a table with no map using one command per line in the Script pane: pick rows with a where condition, run Summary Statistics on the selection, and hide rows with a definition query.\n\nIn this video:\n• select.byAttributes with table and where picks rows of the Predios table\n• Run: 11 of the 12 rows meet area_construida › area_terreno\n• Summary Statistics sums area_terreno of the Predios table\n• The tool read only the selection: FREQUENCY 11, sum 4,952.9\n• layer.definitionQuery hides rows of the table: area_terreno ›= 200\n• Run: the query is now set on the table\n• Now it reads only rows meeting both query and selection: 6 rows, 4,527.3\n\nPredios table: twelve real properties of La Candelaria (address, qualification date, areas), from the Predio table of the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data, queried 18 Dec 2026). The date is text on purpose, to convert it in the video. No owner data.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
+  }
+]

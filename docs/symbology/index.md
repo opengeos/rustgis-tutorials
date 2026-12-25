@@ -1,0 +1,27 @@
+---
+description: "Style points, lines, polygons and rasters, from a single symbol to classes, charts and 3D."
+image: https://i.ytimg.com/vi/uQcwKV8MKyE/maxresdefault.jpg
+---
+
+# 4. Symbology
+
+Style points, lines, polygons and rasters, from a single symbol to classes, charts and 3D.
+
+**12 videos · 12 min**
+
+[Watch the playlist on YouTube](https://www.youtube.com/playlist?list=PLDu0rbi30cwc){ .md-button }
+
+<div class="video-grid">
+<a class="video-card" href="point-symbols-and-stacked-marks/"><img src="https://i.ytimg.com/vi/uQcwKV8MKyE/mqdefault.jpg" srcset="https://i.ytimg.com/vi/uQcwKV8MKyE/mqdefault.jpg 320w, https://i.ytimg.com/vi/uQcwKV8MKyE/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.1 · 1:03</small><strong>Point symbols and stacked marks</strong></a>
+<a class="video-card" href="polygon-fills-merging-and-fill-outside/"><img src="https://i.ytimg.com/vi/TOfeFHZfPBw/mqdefault.jpg" srcset="https://i.ytimg.com/vi/TOfeFHZfPBw/mqdefault.jpg 320w, https://i.ytimg.com/vi/TOfeFHZfPBw/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.2 · 0:56</small><strong>Polygon fills, merging and Fill outside</strong></a>
+<a class="video-card" href="line-strokes-markers-and-arrows/"><img src="https://i.ytimg.com/vi/rZY36cK6AtY/mqdefault.jpg" srcset="https://i.ytimg.com/vi/rZY36cK6AtY/mqdefault.jpg 320w, https://i.ytimg.com/vi/rZY36cK6AtY/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.3 · 1:03</small><strong>Line strokes, markers and arrows</strong></a>
+<a class="video-card" href="width-by-a-field-and-symbols-by-expression/"><img src="https://i.ytimg.com/vi/yVKG0E76vIg/mqdefault.jpg" srcset="https://i.ytimg.com/vi/yVKG0E76vIg/mqdefault.jpg 320w, https://i.ytimg.com/vi/yVKG0E76vIg/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.4 · 0:59</small><strong>Width by a field and symbols by expression</strong></a>
+<a class="video-card" href="unique-values-and-editing-the-classes/"><img src="https://i.ytimg.com/vi/KqOv-mBXDIk/mqdefault.jpg" srcset="https://i.ytimg.com/vi/KqOv-mBXDIk/mqdefault.jpg 320w, https://i.ytimg.com/vi/KqOv-mBXDIk/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.5 · 1:03</small><strong>Unique values and editing the classes</strong></a>
+<a class="video-card" href="graduated-colors-and-proportional-symbols/"><img src="https://i.ytimg.com/vi/iiIGTAy6UgI/mqdefault.jpg" srcset="https://i.ytimg.com/vi/iiIGTAy6UgI/mqdefault.jpg 320w, https://i.ytimg.com/vi/iiIGTAy6UgI/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.6 · 0:59</small><strong>Graduated colors and proportional symbols</strong></a>
+<a class="video-card" href="color-ramps-and-reusable-styles/"><img src="https://i.ytimg.com/vi/87C_yFad7pw/mqdefault.jpg" srcset="https://i.ytimg.com/vi/87C_yFad7pw/mqdefault.jpg 320w, https://i.ytimg.com/vi/87C_yFad7pw/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.7 · 1:03</small><strong>Color ramps and reusable styles</strong></a>
+<a class="video-card" href="raster-color-stretch-rgb-and-classify/"><img src="https://i.ytimg.com/vi/BqZ1jREofck/mqdefault.jpg" srcset="https://i.ytimg.com/vi/BqZ1jREofck/mqdefault.jpg 320w, https://i.ytimg.com/vi/BqZ1jREofck/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.8 · 0:47</small><strong>Raster color: Stretch, RGB and Classify</strong></a>
+<a class="video-card" href="shaded-relief-and-polygons-in-3d/"><img src="https://i.ytimg.com/vi/-HmCBpKhRB0/mqdefault.jpg" srcset="https://i.ytimg.com/vi/-HmCBpKhRB0/mqdefault.jpg 320w, https://i.ytimg.com/vi/-HmCBpKhRB0/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.9 · 0:50</small><strong>Shaded relief and polygons in 3D</strong></a>
+<a class="video-card" href="pie-and-bar-charts-and-point-aggregation/"><img src="https://i.ytimg.com/vi/tGIKF6p26us/mqdefault.jpg" srcset="https://i.ytimg.com/vi/tGIKF6p26us/mqdefault.jpg 320w, https://i.ytimg.com/vi/tGIKF6p26us/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.10 · 1:00</small><strong>Pie and bar charts and point aggregation</strong></a>
+<a class="video-card" href="scale-transparency-blend-and-swipe/"><img src="https://i.ytimg.com/vi/PHax5im4vHc/mqdefault.jpg" srcset="https://i.ytimg.com/vi/PHax5im4vHc/mqdefault.jpg 320w, https://i.ytimg.com/vi/PHax5im4vHc/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.11 · 0:59</small><strong>Scale, transparency, blend and swipe</strong></a>
+<a class="video-card" href="masking-and-layer-properties/"><img src="https://i.ytimg.com/vi/1wgi0cTP2MU/mqdefault.jpg" srcset="https://i.ytimg.com/vi/1wgi0cTP2MU/mqdefault.jpg 320w, https://i.ytimg.com/vi/1wgi0cTP2MU/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>4.12 · 0:58</small><strong>Masking and layer properties</strong></a>
+</div>

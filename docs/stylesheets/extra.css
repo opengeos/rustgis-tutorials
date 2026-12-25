@@ -1,0 +1,60 @@
+/* Thumbnail cards on the home and module pages. */
+.video-grid {
+  display: grid;
+  gap: 1.2rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+  margin: 1.2rem 0;
+}
+
+.md-typeset .video-card {
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-decoration: none;
+}
+
+.md-typeset .video-card img {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+  height: auto;
+  margin-bottom: 0.2rem;
+  object-fit: cover;
+  width: 100%;
+}
+
+.md-typeset .video-card small {
+  color: var(--md-default-fg-color--light);
+  opacity: 1;
+}
+
+.md-typeset .video-card strong {
+  line-height: 1.35;
+}
+
+.md-typeset .video-card span {
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.md-typeset .video-card:hover strong,
+.md-typeset .video-card:focus-visible strong {
+  color: var(--md-accent-fg-color);
+  text-decoration: underline;
+}
+
+/* Responsive 16:9 YouTube embeds. */
+.video-embed {
+  border-radius: 0.5rem;
+  margin: 1.2rem 0 1rem;
+  overflow: hidden;
+}
+
+.video-embed iframe {
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+  height: auto;
+  width: 100%;
+}
