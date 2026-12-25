@@ -1,0 +1,44 @@
+[
+  {
+    "number": 1,
+    "slug": "first-steps",
+    "title": "First steps and projects",
+    "summary": "Install RustGIS, find your way around the window, and learn how projects are opened, saved and recovered.",
+    "playlist": "PLSUCzjqvsmKQ"
+  },
+  {
+    "number": 2,
+    "slug": "data-and-formats",
+    "title": "Data and formats",
+    "summary": "Bring in files, tables, web services, databases and open data, and keep large layers fast.",
+    "playlist": "PLHsdBwftcxPQ"
+  },
+  {
+    "number": 3,
+    "slug": "maps-and-navigation",
+    "title": "Maps and navigation",
+    "summary": "Move around the map, work with coordinates and projections, measure, get directions, and switch to the globe.",
+    "playlist": "PLQuy4wAf418E"
+  },
+  {
+    "number": 4,
+    "slug": "symbology",
+    "title": "Symbology",
+    "summary": "Style points, lines, polygons and rasters, from a single symbol to classes, charts and 3D.",
+    "playlist": "PLDu0rbi30cwc"
+  },
+  {
+    "number": 5,
+    "slug": "labels-and-annotations",
+    "title": "Labels and annotations",
+    "summary": "Label a layer, keep crowded labels readable, and turn labels into annotations you can edit.",
+    "playlist": "PLAg2p1VVb8KM"
+  },
+  {
+    "number": 6,
+    "slug": "tables-and-selection",
+    "title": "Tables, selection and expressions",
+    "summary": "Read and edit the attribute table, select features by value or location, and calculate fields.",
+    "playlist": null
+  }
+]
