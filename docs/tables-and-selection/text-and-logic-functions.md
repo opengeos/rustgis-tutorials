@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/8v1jOqQFKl0/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/8v1jOqQFKl0" title="Text and logic functions in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.15 · 0:49 · 2026-12-25 · [Watch on YouTube](https://youtu.be/8v1jOqQFKl0)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.15 · 0:50 · 2026-12-25 · [Watch on YouTube](https://youtu.be/8v1jOqQFKl0)
 
 Clean and combine text with functions in the field calculator: upper, coalesce for empty values, if for a condition, concat, substr, replace and trim. You will see how a || with an empty field can empty the whole result, and how coalesce fixes it.
 

@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   pull_request:
+  merge_group:
+  # Pick up new videos every day.
+  schedule:
+    - cron: "17 9 * * *"
   workflow_dispatch:
 
 permissions:
@@ -23,6 +27,20 @@ jobs:
           enable-cache: false
       - name: Check that the pages match the data
         run: python3 scripts/build_pages.py --check
+      # New videos go straight to the site: they are not committed, so the cache keeps them
+      # between runs. When YouTube fails, so does the run, and the site stays as it is.
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: .cache/videos.json
+          key: videos-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: videos-
+      - name: Add new videos from YouTube
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python3 scripts/sync_videos.py --cache .cache/videos.json
+          python3 scripts/build_pages.py
+          git diff --stat
       - name: Build the site with Zensical
         run: |
           uv venv --python 3.12

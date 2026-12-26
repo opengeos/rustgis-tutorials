@@ -1,7 +1,8 @@
-"""Refresh data/videos.json from the RustGIS tutorials on the TerraPipe channel.
+"""Refresh data/*.json from the RustGIS tutorials on the TerraPipe channel.
 
 Needs yt-dlp on PATH, or uv to run it with. Only videos missing from the data file
-are fetched; pass --all to fetch every video again.
+are fetched; pass --all to fetch every video again. A module that data/modules.json lacks
+is added with a plain summary, and missing playlists are filled in.
 """
 
 import argparse
@@ -9,13 +10,30 @@ import json
 import re
 import shutil
 import subprocess
+import sys
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.request import urlopen
 
-CHANNEL = "https://www.youtube.com/@TerraPipe/videos"
+CHANNEL = "https://www.youtube.com/@TerraPipe"
+FEED = "https://www.youtube.com/feeds/videos.xml"
+CHANNEL_ID = "UCY-aiSOPOeNjabmjRynTWPw"
+FEED_NAMES = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "media": "http://search.yahoo.com/mrss/",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+}
 DATA = Path(__file__).resolve().parent.parent / "data" / "videos.json"
+MODULES = DATA.with_name("modules.json")
 NUMBERED_TITLE = re.compile(r"^(?P<title>.*RustGIS.*?)\s*\((?P<module>\d+)\.(?P<lesson>\d+)\)$")
-WORKERS = 4
+PLAYLIST_TITLE = re.compile(r"\bRustGIS\b.*\(Module (?P<module>\d+)\)$")
+SERIES_LINE = re.compile(r"^Series “.*”, module \d+: (?P<title>.+?)\.?$", re.MULTILINE)
+CUT_LINK = re.compile(r"https?://\S*(?:\.\.\.|…)")
+POINTER = "All links and credits: https://youtu.be/"
+WORKERS = 2
+# More videos than this vanishing at once means YouTube sent a partial list.
+MAX_GONE = 5
 
 
 def yt_dlp(*args):
@@ -47,55 +65,156 @@ def slugify(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
-def fetch(video_id, slug=None):
-    """Fetch one video's metadata.
+def read_feed(query):
+    """Read a YouTube feed, which describes up to 15 videos.
+
+    Args:
+        query: The feed's query string, which names a channel or a playlist.
+
+    Returns:
+        A dict of (description, upload date as YYYYMMDD) by video id.
+    """
+    with urlopen(f"{FEED}?{query}", timeout=30) as response:
+        root = ET.fromstring(response.read())
+    return {
+        entry.findtext("yt:videoId", namespaces=FEED_NAMES): (
+            entry.findtext("media:group/media:description", namespaces=FEED_NAMES),
+            entry.findtext("atom:published", namespaces=FEED_NAMES)[:10].replace("-", ""),
+        )
+        for entry in root.iterfind("atom:entry", FEED_NAMES)
+    }
+
+
+def describe(video_id):
+    """Read a video's description and upload date from its page.
 
     Args:
         video_id: The YouTube video id.
+
+    Returns:
+        A tuple of the description and the upload date as YYYYMMDD, or None if YouTube
+        left them out. It cuts long links short for bots: the paragraphs with such links
+        give way to a pointer to YouTube.
+    """
+    url = f"https://www.youtube.com/watch?v={video_id}"
+    info = yt_dlp("-J", "--ignore-no-formats-error", url)
+    description, published = info.get("description"), info.get("upload_date")
+    if not description or not published:
+        print(f"::warning::Skipped {url}: YouTube did not describe it")
+        return None
+    if CUT_LINK.search(description):
+        print(f"::warning::Some links of {url} are missing: run the sync with --all later")
+        paragraphs = [p for p in description.split("\n\n") if not CUT_LINK.search(p)]
+        description = "\n\n".join([*paragraphs, POINTER + video_id])
+    return description, published
+
+
+def make_entry(listed, details, slug=None):
+    """Build a video's entry for the data file.
+
+    Args:
+        listed: The video as the channel lists it.
+        details: The video's description and upload date.
         slug: The slug the video already has, kept so that its URL never changes.
 
     Returns:
-        The video's entry for the data file.
+        The entry.
     """
-    info = yt_dlp(
-        "-J", "--ignore-no-formats-error", f"https://www.youtube.com/watch?v={video_id}"
-    )
-    match = NUMBERED_TITLE.match(info["title"])
+    match = NUMBERED_TITLE.match(listed["title"])
     return {
-        "id": video_id,
+        "id": listed["id"],
         "module": int(match["module"]),
         "lesson": int(match["lesson"]),
         "slug": slug or slugify(match["title"]),
         "title": match["title"],
-        "duration": info["duration"],
-        "published": info["upload_date"],
-        "description": info["description"],
+        "duration": int(listed["duration"]),
+        "published": details[1],
+        "description": details[0],
     }
 
 
+def update_modules(modules, videos, playlists):
+    """Add the modules that are missing and fill in the playlists that are.
+
+    Args:
+        modules: The entries of data/modules.json.
+        videos: The entries of data/videos.json.
+        playlists: The channel's RustGIS playlists, as yt-dlp lists them.
+
+    Returns:
+        The updated modules, in order.
+    """
+    by_number = {module["number"]: module for module in modules}
+    for video in videos:
+        if video["module"] not in by_number:
+            series = SERIES_LINE.search(video["description"])
+            title = series["title"] if series else f"Module {video['module']}"
+            by_number[video["module"]] = {
+                "number": video["module"],
+                "slug": slugify(title),
+                "title": title,
+                "summary": f"RustGIS tutorials on this topic: {title}.",
+                "playlist": None,
+            }
+    for playlist in playlists:
+        module = by_number.get(int(PLAYLIST_TITLE.search(playlist["title"])["module"]))
+        if module and not module["playlist"]:
+            module["playlist"] = playlist["id"]
+    return [by_number[number] for number in sorted(by_number)]
+
+
 def main():
-    """Update the data file with the channel's current RustGIS tutorials."""
+    """Update the data files with the channel's current RustGIS tutorials."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--all", action="store_true", help="fetch every video again")
+    parser.add_argument("--cache", type=Path, help="file that keeps the videos between CI runs")
     args = parser.parse_args()
 
-    known = {v["id"]: v for v in json.loads(DATA.read_text())} if DATA.exists() else {}
-    listed = [
-        entry["id"]
-        for entry in yt_dlp("-J", "--flat-playlist", CHANNEL)["entries"]
-        if NUMBERED_TITLE.match(entry["title"])
-    ]
-    wanted = [i for i in listed if args.all or i not in known]
-    with ThreadPoolExecutor(WORKERS) as pool:
-        fetched = pool.map(lambda i: fetch(i, known.get(i, {}).get("slug")), wanted)
-        known.update({video["id"]: video for video in fetched})
+    known = {}
+    for path in filter(None, (args.cache, DATA)):
+        if path.exists():
+            known.update({v["id"]: v for v in json.loads(path.read_text())})
+    listed = {
+        entry["id"]: entry
+        for entry in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/videos")["entries"]
+        if NUMBERED_TITLE.match(entry["title"]) and entry["duration"]
+    }
+    gone = known.keys() - listed.keys()
+    if len(gone) > MAX_GONE:
+        sys.exit(f"{len(gone)} known videos are not listed: {', '.join(sorted(gone))}")
 
-    gone = known.keys() - set(listed)
+    wanted = [i for i in listed if args.all or i not in known]
+    playlists = [
+        p
+        for p in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/playlists")["entries"]
+        if PLAYLIST_TITLE.search(p["title"] or "")
+    ]
+    details = {}
+    if wanted:
+        feeds = [f"channel_id={CHANNEL_ID}", *(f"playlist_id={p['id']}" for p in playlists)]
+        for feed in feeds:
+            details.update(read_feed(feed))
+    with ThreadPoolExecutor(WORKERS) as pool:
+        older = [i for i in wanted if i not in details]
+        details.update(zip(older, pool.map(describe, older)))
+    # A cut description never replaces one that is already known.
+    fetched = [
+        i for i in wanted if details[i] and not (i in known and POINTER in details[i][0])
+    ]
+    for i in fetched:
+        known[i] = make_entry(listed[i], details[i], known.get(i, {}).get("slug"))
     videos = sorted(
         (v for i, v in known.items() if i not in gone), key=lambda v: (v["module"], v["lesson"])
     )
-    DATA.write_text(json.dumps(videos, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(videos)} videos: {len(wanted)} fetched, {len(gone)} no longer listed")
+    text = json.dumps(videos, indent=2, ensure_ascii=False) + "\n"
+    DATA.write_text(text)
+    if args.cache:
+        args.cache.parent.mkdir(parents=True, exist_ok=True)
+        args.cache.write_text(text)
+
+    modules = update_modules(json.loads(MODULES.read_text()), videos, playlists)
+    MODULES.write_text(json.dumps(modules, indent=2, ensure_ascii=False) + "\n")
+    print(f"{len(videos)} videos: {len(fetched)} of {len(wanted)} wanted ones fetched, {len(gone)} no longer listed")
 
 
 if __name__ == "__main__":

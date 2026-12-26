@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/ma1QqUSNw4I/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/ma1QqUSNw4I" title="A table with no map in RustGIS: editing and calculating it" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.19 · 0:55 · 2026-12-25 · [Watch on YouTube](https://youtu.be/ma1QqUSNw4I)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.19 · 0:56 · 2026-12-25 · [Watch on YouTube](https://youtu.be/ma1QqUSNw4I)
 
 Work with a table that has no map: open it from Standalone Tables, edit its cells, add a row and a column, and fill the new column with an expression, such as the ratio of built area to land area.
 

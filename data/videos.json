@@ -5,7 +5,7 @@
     "lesson": 1,
     "slug": "get-rustgis-and-set-it-up-your-way",
     "title": "Get RustGIS and set it up your way",
-    "duration": 56,
+    "duration": 57,
     "published": "20261223",
     "description": "Learn how to get RustGIS, a free and open-source GIS, and set it up your way. Use it in your browser with nothing to install, add it as a web app, or download it for desktop and mobile. Then set the language, the theme, the interface size and what happens when it starts.\n\nIn this video:\n• Use it in your browser, with nothing to install\n• You can also install it as a web app\n• Installers are at downloads.rustgis.app and on GitHub releases\n• On Windows, the easiest way is the Microsoft Store\n• Or use a package manager such as winget or Homebrew\n• On your phone, get it on Google Play and the App Store\n• On the desktop, Check for Updates tells you about new versions\n• The Settings tab gathers RustGIS's options\n• In Language you pick the interface language\n• Theme changes the colours and the scale adjusts the size\n• Start-up decides what happens when RustGIS opens\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 1: First steps and projects."
   },
@@ -655,7 +655,7 @@
     "lesson": 1,
     "slug": "open-the-attribute-table-and-read-it",
     "title": "Open the attribute table and read it in RustGIS",
-    "duration": 45,
+    "duration": 46,
     "published": "20261225",
     "description": "Open the attribute table of a layer in RustGIS and read it: each feature is a row. You will sort a column, filter rows by text, and pick rows to light them up on the map or show only the selected ones.\n\nIn this video:\n• On Home, the Attributes button opens the table of the active layer\n• The table docks under the map; Feature ID numbers each row\n• One click on a header sorts from lowest to highest\n• A second click reverses the order, and a third one removes it\n• Filter rows keeps only the rows that contain the text\n• When you pick rows, their lots light up on the map\n• Selected only shows just the rows you picked\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -695,7 +695,7 @@
     "lesson": 5,
     "slug": "summarising-a-column-statistics-and-infographics",
     "title": "Summarising a column in RustGIS: Statistics and Infographics",
-    "duration": 53,
+    "duration": 54,
     "published": "20261225",
     "description": "Summarize a column without building a new table: Statistics gives count, sum, mean, minimum, maximum and deviation, and works on just the selected rows. You will also read the Infographics of what is in view and open a chart of the layer.\n\nIn this video:\n• Right-click the header and choose Statistics…\n• It gives the count, empty values, sum, mean, minimum, maximum and deviation\n• On a text column it gives the count, empty values and distinct values\n• With Selected only on, the calculation uses just the rows you picked\n• The window confirms it: they are the 3 rows you picked\n• Infographics sums up what you see: how many features and their totals\n• Zoom in and the summary counts only what stays in view\n• Chart this layer… offers bar and scatter charts\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -705,7 +705,7 @@
     "lesson": 6,
     "slug": "pop-ups-which-layers-answer-a-click",
     "title": "Pop-ups in RustGIS: which layers answer a click",
-    "duration": 45,
+    "duration": 46,
     "published": "20261225",
     "description": "Choose which layers answer a click on the map with Identify: only the topmost layer, all visible layers, or the layer picked in the Layers pane. You will step through the features under the click, zoom to one, and turn pop-ups off.\n\nIn this video:\n• On Home, Identify chooses which layers answer the click\n• Topmost Layer shows only the feature of the layer on top\n• Visible Layers adds everything under the click\n• The arrows step from one feature to the next; here, the lot\n• The magnifier brings the map to the feature in the window\n• Selected in Layers asks only the layer picked in the Layers pane\n• No Pop-ups turns the window off: a click opens nothing\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -745,7 +745,7 @@
     "lesson": 10,
     "slug": "selecting-by-location",
     "title": "Selecting by location in RustGIS",
-    "duration": 55,
+    "duration": 56,
     "published": "20261225",
     "description": "Select by position with Select By Location: pick the features of one layer that intersect, contain, lie within or are within a distance of another layer, and invert the result to get the features left outside.\n\nIn this video:\n• Input Features is the layer you want to pick rows from\n• Selecting Features is the layer used as the reference\n• Relationship sets how they relate: intersects, contains, within, or at a distance\n• With Within a distance, type the distance and choose its units\n• Here: lots within 60 meters of a place, new selection\n• Run picks 1,233 lots and paints them on the map\n• Invert set to Yes picks the opposite: the ones left outside\n• Result: the other 2,648 lots, adding up to all 3,881\n\nData in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nThanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -765,7 +765,7 @@
     "lesson": 12,
     "slug": "definition-query-hiding-rows",
     "title": "Definition Query in RustGIS: hiding rows",
-    "duration": 55,
+    "duration": 56,
     "published": "20261225",
     "description": "Hide the rows you do not need with a Definition Query: write a condition, see how many rows match, and the map and statistics use only those. Hidden rows are not selected by later queries until you clear the query.\n\nIn this video:\n• You write a condition and the window says how many rows match: 24 of 3,881\n• Apply: the map draws only those 24 and the layer is renamed filtered\n• The statistics count 24 rows and report 3,857 hidden\n• Select By Attributes with superficie › 0 would match all 3,881 rows\n• But on Apply it picks only 24: hidden rows are not selected\n• Clear on Query brings the 3,881 rows back to the map\n• With no query, the same condition picks all 3,881\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -775,7 +775,7 @@
     "lesson": 13,
     "slug": "writing-conditions",
     "title": "Writing conditions in RustGIS",
-    "duration": 51,
+    "duration": 52,
     "published": "20261225",
     "description": "Write conditions that work: compare a field with a value, combine with AND and OR, use LIKE with %, IN with a list, IS NULL for empty fields and NOT to negate. An incomplete condition is flagged in red and will not apply.\n\nIn this video:\n• AND requires both conditions at once: 347 rows\n• OR accepts either one, and LIKE with % matches the start of the text\n• IN compares against a list of values: 420 rows\n• IS NULL finds the empty fields: 570 lots with no use\n• NOT negates the condition that follows it: 131 rows\n• If the condition is incomplete, the window says so in red and will not apply\n• With a valid condition, Apply picks the 347 rows on the map\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -795,7 +795,7 @@
     "lesson": 15,
     "slug": "text-and-logic-functions",
     "title": "Text and logic functions in RustGIS",
-    "duration": 49,
+    "duration": 50,
     "published": "20261225",
     "description": "Clean and combine text with functions in the field calculator: upper, coalesce for empty values, if for a condition, concat, substr, replace and trim. You will see how a || with an empty field can empty the whole result, and how coalesce fixes it.\n\nIn this video:\n• coalesce() replaces the empty value: the third lot becomes Sin uso\n• if() chooses by a condition: Alto from 2 floors up, otherwise Bajo\n• concat() joins texts, and treats an empty field as empty text\n• substr() cuts a text: the first 6 characters of the code\n• replace() swaps one part of a text for another\n• trim() removes spaces. Careful: with || an empty field makes the whole result empty\n• With coalesce() applied, the etiqueta field no longer has empty values\n\nData in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services (queried 18 Dec 2026). The services declare no usage license.\n\nLot use (“uso”) is the use code with the most built area in each lot, grouped by us from the UAECD/IDECA Object Catalogue (https://ideca.gov.co/sites/default/files/CO_Uso_MR.pdf). It comes from the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data) because the official layer (https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer) was under maintenance; the official layer is the authoritative source.\n\nHeight is the number of floors × 3 m (estimated).\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },
@@ -835,7 +835,7 @@
     "lesson": 19,
     "slug": "a-table-with-no-map-editing-and-calculating-it",
     "title": "A table with no map in RustGIS: editing and calculating it",
-    "duration": 55,
+    "duration": 56,
     "published": "20261225",
     "description": "Work with a table that has no map: open it from Standalone Tables, edit its cells, add a row and a column, and fill the new column with an expression, such as the ratio of built area to land area.\n\nIn this video:\n• Attribute Table opens it below the map: 12 properties with their areas\n• On the Edit tab, editing is on: the table is edited like a layer\n• Double-click a cell and type the new value: 250\n• Moving to another cell completes the change\n• The first icon adds a row: there are now 13\n• The field icon adds a new column: razon\n• The calculator icon fills it with an expression over every row\n• area_construida / area_terreno: each property's ratio, with no map at all\n\nPredios table: twelve real properties of La Candelaria (address, qualification date, areas), from the Predio table of the IDECA test lot layer (https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer, UAECD data, queried 18 Dec 2026). The date is text on purpose, to convert it in the video. No owner data.\n\nThanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.\n\nUse RustGIS in your browser: https://web.rustgis.app\nDownloads: https://downloads.rustgis.app\n\nSeries “RustGIS in under a minute”, module 6: Tables, selection and expressions."
   },

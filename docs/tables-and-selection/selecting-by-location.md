@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/sgyB66Qk_S8/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/sgyB66Qk_S8" title="Selecting by location in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 6: Tables, selection and expressions](index.md) · Lesson 6.10 · 0:55 · 2026-12-25 · [Watch on YouTube](https://youtu.be/sgyB66Qk_S8)
+[Module 6: Tables, selection and expressions](index.md) · Lesson 6.10 · 0:56 · 2026-12-25 · [Watch on YouTube](https://youtu.be/sgyB66Qk_S8)
 
 Select by position with Select By Location: pick the features of one layer that intersect, contain, lie within or are within a distance of another layer, and invert the result to get the features left outside.
 
