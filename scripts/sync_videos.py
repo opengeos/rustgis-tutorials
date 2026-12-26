@@ -65,6 +65,21 @@ def slugify(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
+def unique_slug(title, taken, number):
+    """Turn a title into a slug that is not taken yet.
+
+    Args:
+        title: The title.
+        taken: The slugs already in use.
+        number: The module or lesson number, added to a slug that is taken.
+
+    Returns:
+        The slug.
+    """
+    slug = slugify(title)
+    return f"{slug}-{number}" if slug in taken else slug
+
+
 def read_feed(query):
     """Read a YouTube feed, which describes up to 15 videos.
 
@@ -109,23 +124,28 @@ def describe(video_id):
     return description, published
 
 
-def make_entry(listed, details, slug=None):
+def make_entry(listed, details, known):
     """Build a video's entry for the data file.
 
     Args:
         listed: The video as the channel lists it.
         details: The video's description and upload date.
-        slug: The slug the video already has, kept so that its URL never changes.
+        known: The entries so far, by video id. A video keeps the slug it has there, so
+            that its URL never changes.
 
     Returns:
         The entry.
     """
     match = NUMBERED_TITLE.match(listed["title"])
+    slug = known.get(listed["id"], {}).get("slug")
+    if not slug:
+        taken = {v["slug"] for v in known.values() if v["module"] == int(match["module"])}
+        slug = unique_slug(match["title"], taken, match["lesson"])
     return {
         "id": listed["id"],
         "module": int(match["module"]),
         "lesson": int(match["lesson"]),
-        "slug": slug or slugify(match["title"]),
+        "slug": slug,
         "title": match["title"],
         "duration": int(listed["duration"]),
         "published": details[1],
@@ -151,7 +171,9 @@ def update_modules(modules, videos, playlists):
             title = series["title"] if series else f"Module {video['module']}"
             by_number[video["module"]] = {
                 "number": video["module"],
-                "slug": slugify(title),
+                "slug": unique_slug(
+                    title, {m["slug"] for m in by_number.values()}, video["module"]
+                ),
                 "title": title,
                 "summary": f"RustGIS tutorials on this topic: {title}.",
                 "playlist": None,
@@ -177,13 +199,14 @@ def main():
     listed = {
         entry["id"]: entry
         for entry in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/videos")["entries"]
-        if NUMBERED_TITLE.match(entry["title"]) and entry["duration"]
+        if NUMBERED_TITLE.match(entry["title"])
     }
     gone = known.keys() - listed.keys()
     if len(gone) > MAX_GONE:
         sys.exit(f"{len(gone)} known videos are not listed: {', '.join(sorted(gone))}")
 
-    wanted = [i for i in listed if args.all or i not in known]
+    # A video without a length yet waits for a later run.
+    wanted = [i for i in listed if listed[i]["duration"] and (args.all or i not in known)]
     playlists = [
         p
         for p in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/playlists")["entries"]
@@ -202,7 +225,7 @@ def main():
         i for i in wanted if details[i] and not (i in known and POINTER in details[i][0])
     ]
     for i in fetched:
-        known[i] = make_entry(listed[i], details[i], known.get(i, {}).get("slug"))
+        known[i] = make_entry(listed[i], details[i], known)
     videos = sorted(
         (v for i, v in known.items() if i not in gone), key=lambda v: (v["module"], v["lesson"])
     )
