@@ -167,22 +167,31 @@ def renamed(entry, listed):
 def unique_slugs(videos, before):
     """Give videos of one module that share a slug a number each, in place.
 
-    A video that already had its page keeps the URL; among equals, the oldest does.
+    The page that already had the URL keeps it, then a replacement that took it over, then a
+    video that moved there. A number never takes a slug that another video holds.
 
     Args:
         videos: The entries to show.
         before: The (module, slug) of each video before this run, by video id.
     """
-    taken = set()
-    for video in sorted(
-        videos,
-        key=lambda v: (before.get(v["id"]) != (v["module"], v["slug"]), v["published"], v["id"]),
-    ):
-        slug, number = video["slug"], 2
-        while (video["module"], slug) in taken:
-            slug, number = f"{video['slug']}-{number}", number + 1
-        video["slug"] = slug
-        taken.add((video["module"], slug))
+
+    def rank(video):
+        was = before.get(video["id"])
+        kept = was == (video["module"], video["slug"])
+        return (0 if kept else 1 if was is None else 2, video["published"], video["id"])
+
+    taken = {(v["module"], v["slug"]) for v in videos}
+    owned = set()
+    for video in sorted(videos, key=rank):
+        module, slug = video["module"], video["slug"]
+        if (module, slug) not in owned:
+            owned.add((module, slug))
+            continue
+        number = 2
+        while (module, f"{slug}-{number}") in taken:
+            number += 1
+        video["slug"] = f"{slug}-{number}"
+        taken.add((module, video["slug"]))
 
 
 def make_entry(listed, details, known, listings):
