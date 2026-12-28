@@ -24,3 +24,8 @@ Learn to move around the map in RustGIS: drag, zoom, return to the full extent, 
 - The Navigator rotates and tilts the view and returns to north
 - The Magnifier enlarges what is under the pointer
 - By hand, by steps, by rectangle or with the magnifier: move as you like
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -35,3 +35,8 @@ Height is the number of floors × 3 m (estimated).
 Computed or edited by us from that data: the relief grid, interpolated from the UAECD contour lines and the mask polygon (drawn by us).
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -26,3 +26,8 @@ Learn how to get RustGIS, a free and open-source GIS, and set it up your way. Us
 - In Language you pick the interface language
 - Theme changes the colours and the scale adjusts the size
 - Start-up decides what happens when RustGIS opens
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

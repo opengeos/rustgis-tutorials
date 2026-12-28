@@ -29,3 +29,8 @@ Work with a table that has no map: open it from Standalone Tables, edit its cell
 Predios table: twelve real properties of La Candelaria (address, qualification date, areas), from the Predio table of the IDECA test lot layer (<https://services1.arcgis.com/J5ltM0ovtzXUbp7B/ArcGIS/rest/services/lote/FeatureServer>, UAECD data, queried 18 Dec 2026). The date is text on purpose, to convert it in the video. No owner data.
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

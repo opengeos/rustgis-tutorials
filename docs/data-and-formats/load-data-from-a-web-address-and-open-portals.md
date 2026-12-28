@@ -31,3 +31,8 @@ Bring data that lives on the internet into your map. Learn to add a file from it
 Online sources shown in this video: Populated places: Natural Earth, public domain: <https://www.naturalearthdata.com>; OGC API demo server of pygeoapi: <https://demo.pygeoapi.io>; FlatGeobuf test data: <https://flatgeobuf.org>.
 
 Thanks to Natural Earth, pygeoapi and FlatGeobuf for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

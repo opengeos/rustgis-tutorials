@@ -29,3 +29,8 @@ Protect your work in RustGIS. Learn to undo and redo changes, go back to a point
 ## Data and credits
 
 Synthetic sample data, made for this video (not real data): sample parcels.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

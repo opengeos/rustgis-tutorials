@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/0tBi3D7CDvw/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/0tBi3D7CDvw" title="Zoom To Layer in RustGIS: go straight to any layer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Maps and navigation](index.md) · Lesson 3.2 · 0:59 · 2026-12-23 · [Watch on YouTube](https://youtu.be/0tBi3D7CDvw)
+[Module 3: Maps and navigation](index.md) · Lesson 3.2 · 1:00 · 2026-12-23 · [Watch on YouTube](https://youtu.be/0tBi3D7CDvw)
 
 Jump straight to your data in RustGIS with Zoom To. Go to one layer, to several layers selected with Ctrl, or to just the features you have selected, and return to the whole world with Full Extent.
 
@@ -31,3 +31,8 @@ Jump straight to your data in RustGIS with Zoom To. Go to one layer, to several 
 Data in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services> (queried 18 Dec 2026). The services declare no usage license.
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

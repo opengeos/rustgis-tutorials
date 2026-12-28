@@ -31,3 +31,8 @@ Data in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) a
 Online sources shown in this video: OpenTopoMap tiles (CC BY-SA), map data © OpenStreetMap contributors: <https://opentopomap.org>; Waymarked Trails tiles, map data © OpenStreetMap contributors: <https://hiking.waymarkedtrails.org>.
 
 Thanks to UAECD (Bogotá Cadastre), IDECA, the OpenStreetMap contributors, OpenTopoMap and Waymarked Trails for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -23,3 +23,8 @@ Get more accurate results when you move between datums in RustGIS. Datum grids h
 - Untick it and the grids already downloaded stay in use
 - Without the grid, RustGIS uses another transformation and says so: up to about 10 m off
 - Datum grids: transformation accuracy, one click away
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

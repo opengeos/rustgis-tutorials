@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/2uL1HpKW-_c/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/2uL1HpKW-_c" title="Globe, 3D views, other worlds and borders in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Maps and navigation](index.md) · Lesson 3.15 · 0:56 · 2026-12-24 · [Watch on YouTube](https://youtu.be/2uL1HpKW-_c)
+[Module 3: Maps and navigation](index.md) · Lesson 3.15 · 0:57 · 2026-12-24 · [Watch on YouTube](https://youtu.be/2uL1HpKW-_c)
 
 Step out of the flat map. Learn to see the Earth as a globe, use the local view, add terrain, and tilt and rotate the view in 3D. You will also see how to travel to other worlds, such as the Moon or Mars, and how to change how borders are drawn with the worldview.
 
@@ -31,3 +31,8 @@ Step out of the flat map. Learn to see the Earth as a globe, use the local view,
 Online sources shown in this video: Terrain tiles: Terrarium tiles of the Mapzen / AWS open Terrain Tiles dataset: <https://registry.opendata.aws/terrain-tiles/>.
 
 Thanks to the Terrain Tiles project for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

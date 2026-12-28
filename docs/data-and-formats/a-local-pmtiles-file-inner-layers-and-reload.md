@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/QEL_cEJtNkc/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/QEL_cEJtNkc" title="A local PMTiles file in RustGIS: inner layers and reload" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Data and formats](index.md) · Lesson 2.13 · 0:59 · 2026-12-23 · [Watch on YouTube](https://youtu.be/QEL_cEJtNkc)
+[Module 2: Data and formats](index.md) · Lesson 2.13 · 1:00 · 2026-12-23 · [Watch on YouTube](https://youtu.be/QEL_cEJtNkc)
 
 Open a local PMTiles file in RustGIS: Add Tile Layer takes its path, or use Add Data or drop it on the map. See the layers inside the file, switch them on and off, zoom to the layer, change its opacity and reload the data when the file changes.
 
@@ -28,3 +28,8 @@ Open a local PMTiles file in RustGIS: Add Tile Layer takes its path, or use Add 
 ## Data and credits
 
 The vector tiles were built by us from the La Candelaria lots and streets above.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

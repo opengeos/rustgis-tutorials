@@ -39,6 +39,13 @@
     "slug": "tables-and-selection",
     "title": "Tables, selection and expressions",
     "summary": "Read and edit the attribute table, select features by value or location, and calculate fields.",
-    "playlist": null
+    "playlist": "PLf4iWWIS9HT8"
+  },
+  {
+    "number": 7,
+    "slug": "editing",
+    "title": "Editing",
+    "summary": "Create and edit features: drawing, snapping, reshaping, topology, templates, attribute rules and annotation.",
+    "playlist": "PLGeWg_tN0F4Q"
   }
 ]

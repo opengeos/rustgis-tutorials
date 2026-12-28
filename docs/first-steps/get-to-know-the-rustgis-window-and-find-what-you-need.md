@@ -26,3 +26,8 @@ A tour of the RustGIS window so you know where everything is: the ribbon, the La
 - On Help, Learning Resources opens the user guide
 - About shows the RustGIS version
 - Shortcuts shows the list of keyboard shortcuts
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

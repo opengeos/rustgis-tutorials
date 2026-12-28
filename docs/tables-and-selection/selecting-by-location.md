@@ -29,3 +29,8 @@ Select by position with Select By Location: pick the features of one layer that 
 Data in this video: La Candelaria, Bogotá. Lots and places (schools, parks, museums, universities) from UAECD (Bogotá Cadastre) and IDECA, with the Education Secretariat (SED) and the Culture, Recreation and Sport Secretariat (SCRD) for schools and museums, open map services at <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services> (queried 18 Dec 2026). The services declare no usage license.
 
 Thanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

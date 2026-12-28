@@ -33,3 +33,8 @@ Data in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) a
 Parcels of Alto Prado, Barranquilla: Gerencia de Gestión Catastral, open data service <https://miciudad.barranquilla.gov.co/server/rest/services/catastro/datosabiertos/FeatureServer> (queried 18 Dec 2026). The service declares no usage license.
 
 Thanks to UAECD (Bogotá Cadastre), IDECA and the Gerencia de Gestión Catastral of Barranquilla for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

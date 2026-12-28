@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/MIh-rEF80LE/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/MIh-rEF80LE" title="SQL queries and your data sources in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Data and formats](index.md) · Lesson 2.10 · 1:03 · 2026-12-23 · [Watch on YouTube](https://youtu.be/MIh-rEF80LE)
+[Module 2: Data and formats](index.md) · Lesson 2.10 · 1:04 · 2026-12-23 · [Watch on YouTube](https://youtu.be/MIh-rEF80LE)
 
 Query your data with SQL and organize your sources. Learn to write DuckDB queries in the SQL pane, read Parquet, CSV or DuckDB databases and send the result to the map as a new layer. You will also see the Data Sources pane: recent items, favourites, folders, named connections and private S3 buckets.
 
@@ -33,3 +33,8 @@ Synthetic sample data, made for this video (not real data): a sample GeoPackage 
 Online sources shown in this video: Populated places: Natural Earth, public domain: <https://www.naturalearthdata.com>; OGC API demo server of pygeoapi: <https://demo.pygeoapi.io>.
 
 Thanks to Natural Earth and pygeoapi for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

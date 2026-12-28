@@ -1,8 +1,12 @@
 """Refresh data/*.json from the RustGIS tutorials on the TerraPipe channel.
 
-Needs yt-dlp on PATH, or uv to run it with. Only videos missing from the data file
-are fetched; pass --all to fetch every video again. A module that data/modules.json lacks
-is added with a plain summary, and missing playlists are filled in.
+Needs yt-dlp on PATH, or uv to run it with. Only videos missing from the data file, or
+whose title or lesson number changed on the channel, are fetched; pass --all to fetch every
+video again, which also refreshes the descriptions. A video that replaces another with the
+same lesson number takes over the old page's slug, so its URL stays. A module that
+data/modules.json lacks is added with a plain summary, and missing playlists are filled in.
+With --all, the exit status is 3 when some video could not be read: the data is written, but
+the refresh should run again.
 """
 
 import argparse
@@ -32,6 +36,8 @@ SERIES_LINE = re.compile(r"^Series “.*”, module \d+: (?P<title>.+?)\.?$", re
 CUT_LINK = re.compile(r"https?://\S*(?:\.\.\.|…)")
 POINTER = "All links and credits: https://youtu.be/"
 WORKERS = 2
+# Exit status of a --all run that left some video unread.
+INCOMPLETE = 3
 # More videos than this vanishing at once means YouTube sent a partial list.
 MAX_GONE = 5
 
@@ -124,20 +130,59 @@ def describe(video_id):
     return description, published
 
 
-def make_entry(listed, details, known):
+def lesson_number(title):
+    """Read the module and lesson numbers that end a title."""
+    match = NUMBERED_TITLE.match(title)
+    return int(match["module"]), int(match["lesson"])
+
+
+def replaced_slug(listed, known, listings):
+    """Find the slug of the video that a listed video replaces.
+
+    Args:
+        listed: The video as the channel lists it.
+        known: The entries so far, by video id.
+        listings: The videos the channel lists, by video id.
+
+    Returns:
+        The slug of the oldest other video with the same lesson number, or None.
+    """
+    number = lesson_number(listed["title"])
+    olds = [
+        v
+        for i, v in known.items()
+        if i != listed["id"]
+        and (v["module"], v["lesson"]) == number
+        and (i not in listings or lesson_number(listings[i]["title"]) == number)
+    ]
+    return min(olds, key=lambda v: v["published"])["slug"] if olds else None
+
+
+def renamed(entry, listed):
+    """Tell whether the channel lists a known video under another title or number."""
+    match = NUMBERED_TITLE.match(listed["title"])
+    return (entry["title"], entry["module"], entry["lesson"]) != (
+        match["title"],
+        int(match["module"]),
+        int(match["lesson"]),
+    )
+
+
+def make_entry(listed, details, known, listings):
     """Build a video's entry for the data file.
 
     Args:
         listed: The video as the channel lists it.
         details: The video's description and upload date.
         known: The entries so far, by video id. A video keeps the slug it has there, so
-            that its URL never changes.
+            that its URL never changes; a new one takes the slug of the video it replaces.
+        listings: The videos the channel lists, by video id.
 
     Returns:
         The entry.
     """
     match = NUMBERED_TITLE.match(listed["title"])
-    slug = known.get(listed["id"], {}).get("slug")
+    slug = known.get(listed["id"], {}).get("slug") or replaced_slug(listed, known, listings)
     if not slug:
         taken = {v["slug"] for v in known.values() if v["module"] == int(match["module"])}
         slug = unique_slug(match["title"], taken, match["lesson"])
@@ -193,7 +238,8 @@ def main():
     args = parser.parse_args()
 
     known = {}
-    for path in filter(None, (args.cache, DATA)):
+    # The cache comes last, so that it wins over the committed file.
+    for path in filter(None, (DATA, args.cache)):
         if path.exists():
             known.update({v["id"]: v for v in json.loads(path.read_text())})
     listed = {
@@ -202,11 +248,12 @@ def main():
         if NUMBERED_TITLE.match(entry["title"])
     }
     gone = known.keys() - listed.keys()
-    if len(gone) > MAX_GONE:
-        sys.exit(f"{len(gone)} known videos are not listed: {', '.join(sorted(gone))}")
-
     # A video without a length yet waits for a later run.
-    wanted = [i for i in listed if listed[i]["duration"] and (args.all or i not in known)]
+    wanted = [
+        i
+        for i in listed
+        if listed[i]["duration"] and (args.all or i not in known or renamed(known[i], listed[i]))
+    ]
     playlists = [
         p
         for p in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/playlists")["entries"]
@@ -225,10 +272,20 @@ def main():
         i for i in wanted if details[i] and not (i in known and POINTER in details[i][0])
     ]
     for i in fetched:
-        known[i] = make_entry(listed[i], details[i], known)
-    videos = sorted(
-        (v for i, v in known.items() if i not in gone), key=lambda v: (v["module"], v["lesson"])
-    )
+        known[i] = make_entry(listed[i], details[i], known, listed)
+    # Of two listed videos with one number, the page shows the one listed first (the newer).
+    shown, seen = [], set()
+    for i in listed:
+        number = (known[i]["module"], known[i]["lesson"]) if i in known else None
+        if number and number not in seen:
+            seen.add(number)
+            shown.append(known[i])
+    # A video whose lesson number is still shown was replaced, not lost.
+    replaced = {i for i in gone if (known[i]["module"], known[i]["lesson"]) in seen}
+    lost = sorted(gone - replaced)
+    if len(lost) > MAX_GONE:
+        sys.exit(f"{len(lost)} known videos are not listed: {', '.join(lost)}")
+    videos = sorted(shown, key=lambda v: (v["module"], v["lesson"]))
     text = json.dumps(videos, indent=2, ensure_ascii=False) + "\n"
     DATA.write_text(text)
     if args.cache:
@@ -237,7 +294,9 @@ def main():
 
     modules = update_modules(json.loads(MODULES.read_text()), videos, playlists)
     MODULES.write_text(json.dumps(modules, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(videos)} videos: {len(fetched)} of {len(wanted)} wanted ones fetched, {len(gone)} no longer listed")
+    print(f"{len(videos)} videos: {len(fetched)} of {len(wanted)} wanted ones fetched, {len(lost)} no longer listed, {len(replaced)} replaced")
+    if args.all and len(fetched) < len(listed):
+        sys.exit(INCOMPLETE)
 
 
 if __name__ == "__main__":

@@ -24,3 +24,8 @@ Save a view you like as a bookmark in RustGIS and come back to it with one click
 - One click on Madrid and the map returns to that view
 - Manage Bookmarks opens a panel to rename, reorder and zoom to each one
 - Import and Export carry your bookmarks in a file, to share them
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

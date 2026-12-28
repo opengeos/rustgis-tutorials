@@ -29,3 +29,8 @@ Make your big data run faster in RustGIS. Learn to fill and empty the feature ca
 ## Data and credits
 
 Synthetic sample data, made for this video (not real data): a sample table of cities.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

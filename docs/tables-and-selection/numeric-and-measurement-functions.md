@@ -30,3 +30,8 @@ Data in this video: La Candelaria, Bogotá. Lots and streets from UAECD (Bogotá
 Height is the number of floors × 3 m (estimated).
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

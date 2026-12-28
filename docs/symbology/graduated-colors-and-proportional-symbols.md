@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/iiIGTAy6UgI/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/iiIGTAy6UgI" title="Graduated colors and proportional symbols in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 4: Symbology](index.md) · Lesson 4.6 · 0:59 · 2026-12-24 · [Watch on YouTube](https://youtu.be/iiIGTAy6UgI)
+[Module 4: Symbology](index.md) · Lesson 4.6 · 1:00 · 2026-12-24 · [Watch on YouTube](https://youtu.be/iiIGTAy6UgI)
 
 Color a numeric field by classes in RustGIS with Graduated Colors, and choose how the classes are cut: quantile, number of classes or Head/Tail Breaks. You will also draw proportional symbols by a field and compare scaling by radius and by area.
 
@@ -33,3 +33,8 @@ Data in this video: La Candelaria, Bogotá. Lots and places (schools, parks, mus
 Height is the number of floors × 3 m (estimated).
 
 Thanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -25,3 +25,8 @@ Download open maps and find satellite imagery without leaving RustGIS. Learn to 
 - You get a list of scenes and their footprints on the map
 - Add one and it arrives as a raster image
 - There are explorers for Sentinel-2, Planet, Vantor and OpenAerialMap
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

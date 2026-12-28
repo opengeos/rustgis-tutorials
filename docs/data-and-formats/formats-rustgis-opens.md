@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/YVEMZQhPtOo/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/YVEMZQhPtOo" title="Formats RustGIS opens" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Data and formats](index.md) · Lesson 2.1 · 1:02 · 2026-12-23 · [Watch on YouTube](https://youtu.be/YVEMZQhPtOo)
+[Module 2: Data and formats](index.md) · Lesson 2.1 · 1:03 · 2026-12-23 · [Watch on YouTube](https://youtu.be/YVEMZQhPtOo)
 
 See the file formats RustGIS opens: GeoJSON and Shapefile (even zipped), GeoPackage, GeoParquet and FlatGeobuf, KML and KMZ, GPX, spreadsheets, GML, tables without geometry and LiDAR point clouds. Add Data recognizes the format, and you can drop any file on the map.
 
@@ -35,3 +35,8 @@ Lot use (“uso”) is the use code with the most built area in each lot, groupe
 Computed or edited by us from that data: the LiDAR-style point cloud, made from that relief grid.
 
 Thanks to the Education Secretariat (SED), the Culture, Recreation and Sport Secretariat (SCRD), UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -32,13 +32,28 @@ jobs:
       - if: github.ref == 'refs/heads/main'
         uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
-          path: .cache/videos.json
+          path: .cache
           key: videos-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: videos-
       - name: Add new videos from YouTube
         if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 scripts/sync_videos.py --cache .cache/videos.json
+          # Two days after a RustGIS release, every video is read again once, which refreshes
+          # the descriptions. .cache/refreshed holds the release that was last refreshed for.
+          read -r tag published < <(gh api repos/opengeos/RustGIS/releases/latest \
+            --jq '[.tag_name, .published_at] | @tsv')
+          all=""
+          if [ "$tag" != "$(cat .cache/refreshed 2>/dev/null)" ] \
+            && [ "$(date -u +%s)" -ge $(( $(date -u -d "$published" +%s) + 172800 )) ]; then
+            all="--all"
+          fi
+          status=0
+          python3 scripts/sync_videos.py $all --cache .cache/videos.json || status=$?
+          # 3: the refresh missed some video. Publish what there is and try again next run.
+          if [ "$status" != 0 ] && [ "$status" != 3 ]; then exit "$status"; fi
+          if [ -n "$all" ] && [ "$status" = 0 ]; then echo "$tag" > .cache/refreshed; fi
           python3 scripts/build_pages.py
           git diff --stat
       - name: Build the site with Zensical

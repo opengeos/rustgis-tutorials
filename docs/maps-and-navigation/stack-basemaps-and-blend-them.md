@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/HeWFcfSRC3I/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/HeWFcfSRC3I" title="Stack basemaps and blend them in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 3: Maps and navigation](index.md) · Lesson 3.13 · 0:49 · 2026-12-23 · [Watch on YouTube](https://youtu.be/HeWFcfSRC3I)
+[Module 3: Maps and navigation](index.md) · Lesson 3.13 · 0:50 · 2026-12-23 · [Watch on YouTube](https://youtu.be/HeWFcfSRC3I)
 
 Mix basemaps to get the look you want in RustGIS. Stack a second basemap on the first, then change its opacity and order, and combine them with blend modes such as Multiply, Screen and Overlay.
 
@@ -29,3 +29,8 @@ Mix basemaps to get the look you want in RustGIS. Stack a second basemap on the 
 Data in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) and IDECA, open map services at <https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services> (queried 18 Dec 2026). The services declare no usage license.
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

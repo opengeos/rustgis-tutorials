@@ -7,7 +7,9 @@ image: https://i.ytimg.com/vi/-E220_I4rX4/maxresdefault.jpg
 
 Read and edit the attribute table, select features by value or location, and calculate fields.
 
-**20 videos · 17 min**
+**21 videos · 18 min**
+
+[Watch the playlist on YouTube](https://www.youtube.com/playlist?list=PLf4iWWIS9HT8){ .md-button }
 
 <div class="video-grid">
 <a class="video-card" href="open-the-attribute-table-and-read-it/"><img src="https://i.ytimg.com/vi/-E220_I4rX4/mqdefault.jpg" srcset="https://i.ytimg.com/vi/-E220_I4rX4/mqdefault.jpg 320w, https://i.ytimg.com/vi/-E220_I4rX4/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>6.1 · 0:46</small><strong>Open the attribute table and read it</strong></a>
@@ -30,4 +32,5 @@ Read and edit the attribute table, select features by value or location, and cal
 <a class="video-card" href="converting-text-to-a-date/"><img src="https://i.ytimg.com/vi/LOB6IBoAzug/mqdefault.jpg" srcset="https://i.ytimg.com/vi/LOB6IBoAzug/mqdefault.jpg 320w, https://i.ytimg.com/vi/LOB6IBoAzug/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>6.18 · 1:00</small><strong>Converting text to a date</strong></a>
 <a class="video-card" href="a-table-with-no-map-editing-and-calculating-it/"><img src="https://i.ytimg.com/vi/ma1QqUSNw4I/mqdefault.jpg" srcset="https://i.ytimg.com/vi/ma1QqUSNw4I/mqdefault.jpg 320w, https://i.ytimg.com/vi/ma1QqUSNw4I/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>6.19 · 0:56</small><strong>A table with no map: editing and calculating it</strong></a>
 <a class="video-card" href="selecting-and-filtering-a-table-with-no-map/"><img src="https://i.ytimg.com/vi/7C_uKXZg9F4/mqdefault.jpg" srcset="https://i.ytimg.com/vi/7C_uKXZg9F4/mqdefault.jpg 320w, https://i.ytimg.com/vi/7C_uKXZg9F4/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>6.20 · 0:56</small><strong>Selecting and filtering a table with no map</strong></a>
+<a class="video-card" href="time-zone-of-a-date-time-field/"><img src="https://i.ytimg.com/vi/4sIgIU7ES7s/mqdefault.jpg" srcset="https://i.ytimg.com/vi/4sIgIU7ES7s/mqdefault.jpg 320w, https://i.ytimg.com/vi/4sIgIU7ES7s/maxresdefault.jpg 1280w" sizes="(max-width: 480px) 90vw, 300px" width="320" height="180" alt="" loading="lazy"><small>6.21 · 1:01</small><strong>Time zone of a date-time field</strong></a>
 </div>

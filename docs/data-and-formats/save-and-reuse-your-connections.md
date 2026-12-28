@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/Jtv8FTl0WYE/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/Jtv8FTl0WYE" title="Save and reuse your connections in RustGIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Data and formats](index.md) · Lesson 2.6 · 1:00 · 2026-12-23 · [Watch on YouTube](https://youtu.be/Jtv8FTl0WYE)
+[Module 2: Data and formats](index.md) · Lesson 2.6 · 1:01 · 2026-12-23 · [Watch on YouTube](https://youtu.be/Jtv8FTl0WYE)
 
 Save and reuse your connections in RustGIS. Data Sources gathers where your data comes from: create a named connection, test it, choose how it logs in (the key is never saved in the project), open it, add several layers at once and manage it from its right-click menu. The Library already holds public sources.
 
@@ -33,3 +33,8 @@ Data in this video: La Candelaria, Bogotá. Lots from UAECD (Bogotá Cadastre) a
 Online sources shown in this video: NASA GIBS (Global Imagery Browse Services): <https://gibs.earthdata.nasa.gov>.
 
 Thanks to UAECD (Bogotá Cadastre), IDECA and NASA GIBS for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

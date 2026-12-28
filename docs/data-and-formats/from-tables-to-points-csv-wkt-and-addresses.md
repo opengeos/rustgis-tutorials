@@ -9,7 +9,7 @@ image: https://i.ytimg.com/vi/uQ3A06B6nmE/maxresdefault.jpg
   <iframe src="https://www.youtube-nocookie.com/embed/uQ3A06B6nmE" title="From tables to points in RustGIS: CSV, WKT and addresses" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Module 2: Data and formats](index.md) · Lesson 2.4 · 0:57 · 2026-12-23 · [Watch on YouTube](https://youtu.be/uQ3A06B6nmE)
+[Module 2: Data and formats](index.md) · Lesson 2.4 · 0:58 · 2026-12-23 · [Watch on YouTube](https://youtu.be/uQ3A06B6nmE)
 
 Turn tables into points on the map. Learn to load a CSV or a spreadsheet with longitude and latitude columns, to use a WKT column that holds each row's geometry, and to geocode addresses to create a point layer with the result.
 
@@ -28,3 +28,8 @@ Turn tables into points on the map. Learn to load a CSV or a spreadsheet with lo
 ## Data and credits
 
 Synthetic sample data, made for this video (not real data): a sample table of cities and a sample table of addresses.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

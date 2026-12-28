@@ -29,3 +29,8 @@ Fix the most common problems with your source files. Learn to reconnect a file t
 ## Data and credits
 
 Synthetic sample data, made for this video (not real data): a sample GeoPackage with cities, a sample table of cities, sample cities of France and a sample CAD drawing.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

@@ -58,3 +58,9 @@
   height: auto;
   width: 100%;
 }
+
+/* The author's signature under a tutorial. */
+.md-typeset .made-by {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+}

@@ -33,3 +33,8 @@ Data in this video: La Candelaria, Bogotá. Lots and streets from UAECD (Bogotá
 Imagery: 2025 urban orthophoto of Bogotá around the Plaza de Bolívar, from the open ImageServer of Catastro Bogotá (<https://serviciosgis.catastrobogota.gov.co/image/rest/services/imagenesfunciones/orthourbana2025funcion/ImageServer>, queried 21 Dec 2026). The service declares no usage license.
 
 Thanks to UAECD (Bogotá Cadastre) and IDECA for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }

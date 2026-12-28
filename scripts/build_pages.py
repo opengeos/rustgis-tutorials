@@ -59,16 +59,20 @@ def split_description(description):
         description: The full description.
 
     Returns:
-        A tuple of the introduction, the list of steps and the list of data credits.
+        A tuple of the introduction, the list of steps, the list of data credits and the
+        author paragraph, which is None if there is none.
     """
     intro, *rest = description.split("\n\n")
     steps = []
     if rest and rest[0].startswith("In this video:\n"):
         steps = rest.pop(0).split("\n")[1:]
+    author = next((p for p in rest if p.startswith("Made by ")), None)
     credits = [
-        p for p in rest if not p.startswith(("Use RustGIS in your browser:", "Series “"))
+        p
+        for p in rest
+        if not p.startswith(("Use RustGIS in your browser:", "Series “", "Made by "))
     ]
-    return intro, [s.removeprefix("•").strip() for s in steps], credits
+    return intro, [s.removeprefix("•").strip() for s in steps], credits, author
 
 
 def front_matter(description, video):
@@ -177,7 +181,7 @@ def module_page(module):
 
 def video_page(module, video):
     """Build a tutorial's page."""
-    intro, steps, credits = split_description(video["description"])
+    intro, steps, credits, author = split_description(video["description"])
     published = f"{video['published'][:4]}-{video['published'][4:6]}-{video['published'][6:]}"
     page = front_matter(intro, video) + f"""# {markdown(short_title(video))}
 
@@ -196,6 +200,8 @@ def video_page(module, video):
             markdown(p).replace("\n", "<br>\n") for p in credits
         )
         page += "\n"
+    if author:
+        page += "\n" + markdown(author).replace("\n", "<br>\n") + "\n{ .made-by }\n"
     return page
 
 

@@ -31,3 +31,8 @@ Connect RustGIS to map services and databases. Learn to add WMS, WMTS, WFS, WCS,
 Online sources shown in this video: NASA GIBS (Global Imagery Browse Services): <https://gibs.earthdata.nasa.gov>.
 
 Thanks to NASA GIBS for making these data open.
+
+Made by Jose Gregorio Rincon, GIS Developer.<br>
+LinkedIn: <https://www.linkedin.com/in/jgregoriorincon><br>
+GitHub: <https://github.com/jgregoriorincon>
+{ .made-by }
