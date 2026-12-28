@@ -148,12 +148,18 @@ def replaced_slug(listed, known, listings):
         The slug of the oldest other video with the same lesson number, or None.
     """
     number = lesson_number(listed["title"])
+    # Slugs of videos that moved to another lesson stay theirs, even if an older video had them.
+    moved = {
+        v["slug"]
+        for i, v in known.items()
+        if v["module"] == number[0]
+        and i in listings
+        and lesson_number(listings[i]["title"]) != number
+    }
     olds = [
         v
         for i, v in known.items()
-        if i != listed["id"]
-        and (v["module"], v["lesson"]) == number
-        and (i not in listings or lesson_number(listings[i]["title"]) == number)
+        if i != listed["id"] and (v["module"], v["lesson"]) == number and v["slug"] not in moved
     ]
     return min(olds, key=lambda v: v["published"])["slug"] if olds else None
 
@@ -276,7 +282,8 @@ def main():
     # Of two listed videos with one number, the page shows the one listed first (the newer).
     shown, seen = [], set()
     for i in listed:
-        number = (known[i]["module"], known[i]["lesson"]) if i in known else None
+        # The channel's number, so that a moved video that could not be read is not dropped.
+        number = lesson_number(listed[i]["title"]) if i in known else None
         if number and number not in seen:
             seen.add(number)
             shown.append(known[i])
