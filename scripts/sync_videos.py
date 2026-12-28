@@ -149,11 +149,7 @@ def replaced_slug(listed, known, listings):
     """
     number = lesson_number(listed["title"])
     olds = [
-        v
-        for i, v in known.items()
-        if i != listed["id"]
-        and (v["module"], v["lesson"]) == number
-        and (i not in listings or lesson_number(listings[i]["title"]) == number)
+        v for i, v in known.items() if i != listed["id"] and (v["module"], v["lesson"]) == number
     ]
     return min(olds, key=lambda v: v["published"])["slug"] if olds else None
 
@@ -166,6 +162,36 @@ def renamed(entry, listed):
         int(match["module"]),
         int(match["lesson"]),
     )
+
+
+def unique_slugs(videos, before):
+    """Give videos of one module that share a slug a number each, in place.
+
+    The page that already had the URL keeps it, then a replacement that took it over, then a
+    video that moved there. A number never takes a slug that another video holds.
+
+    Args:
+        videos: The entries to show.
+        before: The (module, slug) of each video before this run, by video id.
+    """
+
+    def rank(video):
+        was = before.get(video["id"])
+        kept = was == (video["module"], video["slug"])
+        return (0 if kept else 1 if was is None else 2, video["published"], video["id"])
+
+    taken = {(v["module"], v["slug"]) for v in videos}
+    owned = set()
+    for video in sorted(videos, key=rank):
+        module, slug = video["module"], video["slug"]
+        if (module, slug) not in owned:
+            owned.add((module, slug))
+            continue
+        number = 2
+        while (module, f"{slug}-{number}") in taken:
+            number += 1
+        video["slug"] = f"{slug}-{number}"
+        taken.add((module, video["slug"]))
 
 
 def make_entry(listed, details, known, listings):
@@ -242,6 +268,7 @@ def main():
     for path in filter(None, (DATA, args.cache)):
         if path.exists():
             known.update({v["id"]: v for v in json.loads(path.read_text())})
+    before = {i: (v["module"], v["slug"]) for i, v in known.items()}
     listed = {
         entry["id"]: entry
         for entry in yt_dlp("-J", "--flat-playlist", f"{CHANNEL}/videos")["entries"]
@@ -276,15 +303,18 @@ def main():
     # Of two listed videos with one number, the page shows the one listed first (the newer).
     shown, seen = [], set()
     for i in listed:
-        number = (known[i]["module"], known[i]["lesson"]) if i in known else None
+        # The channel's number, so that a moved video that could not be read is not dropped.
+        number = lesson_number(listed[i]["title"]) if i in known else None
         if number and number not in seen:
             seen.add(number)
             shown.append(known[i])
     # A video whose lesson number is still shown was replaced, not lost.
-    replaced = {i for i in gone if (known[i]["module"], known[i]["lesson"]) in seen}
+    numbers = {(v["module"], v["lesson"]) for v in shown}
+    replaced = {i for i in gone if (known[i]["module"], known[i]["lesson"]) in numbers}
     lost = sorted(gone - replaced)
     if len(lost) > MAX_GONE:
         sys.exit(f"{len(lost)} known videos are not listed: {', '.join(lost)}")
+    unique_slugs(shown, before)
     videos = sorted(shown, key=lambda v: (v["module"], v["lesson"]))
     text = json.dumps(videos, indent=2, ensure_ascii=False) + "\n"
     DATA.write_text(text)

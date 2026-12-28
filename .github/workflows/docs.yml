@@ -42,10 +42,11 @@ jobs:
         run: |
           # Two days after a RustGIS release, every video is read again once, which refreshes
           # the descriptions. .cache/refreshed holds the release that was last refreshed for.
-          read -r tag published < <(gh api repos/opengeos/RustGIS/releases/latest \
-            --jq '[.tag_name, .published_at] | @tsv')
+          release=$(gh api repos/opengeos/RustGIS/releases/latest \
+            --jq '[.tag_name, .published_at] | @tsv') || release=""
+          read -r tag published <<<"$release"
           all=""
-          if [ "$tag" != "$(cat .cache/refreshed 2>/dev/null)" ] \
+          if [ -n "$tag" ] && [ "$tag" != "$(cat .cache/refreshed 2>/dev/null)" ] \
             && [ "$(date -u +%s)" -ge $(( $(date -u -d "$published" +%s) + 172800 )) ]; then
             all="--all"
           fi
